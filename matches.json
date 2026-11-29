@@ -1,9 +1,9 @@
 {
-  "last_updated": "2026-11-29 02:27:01 UTC",
+  "last_updated": "2026-11-29 03:19:02 UTC",
   "matches": {
     "name": "Fancode Live Matches Data in Json",
     "telegram": "https://t.me/+rQTz5VL8CRpjNTZl",
-    "last update time": "07:46:58 AM 29-11-2026",
+    "last update time": "08:37:52 AM 29-11-2026",
     "matches": [
       {
         "event_category": "Cricket",
@@ -90,18 +90,6 @@
         "startTime": "08:00:00 PM 29-11-2026"
       },
       {
-        "event_category": "Football",
-        "match_id": 4247699,
-        "title": "Valencia CF vs CA Osasuna (LALIGA 2026-27)",
-        "match_name": "Valencia CF vs CA Osasuna",
-        "event_name": "LALIGA 2026-27",
-        "src": "https://www.fancode.com/skillup-uploads/cms-media/4247699_53004_VAL_OSN_FC-Web.png",
-        "team_1": "Valencia CF",
-        "team_2": "CA Osasuna",
-        "status": "UPCOMING",
-        "startTime": "06:30:00 PM 29-11-2026"
-      },
-      {
         "event_category": "Cricket",
         "match_id": 4250915,
         "title": "Muscat Shaheens  Women vs Danube Titans  Women (Oman Women's D20, 2026)",
@@ -112,6 +100,18 @@
         "team_2": "Danube Titans  Women",
         "status": "UPCOMING",
         "startTime": "08:30:00 PM 29-11-2026"
+      },
+      {
+        "event_category": "Football",
+        "match_id": 4247699,
+        "title": "Valencia CF vs CA Osasuna (LALIGA 2026-27)",
+        "match_name": "Valencia CF vs CA Osasuna",
+        "event_name": "LALIGA 2026-27",
+        "src": "https://www.fancode.com/skillup-uploads/cms-media/4247699_53004_VAL_OSN_FC-Web.png",
+        "team_1": "Valencia CF",
+        "team_2": "CA Osasuna",
+        "status": "UPCOMING",
+        "startTime": "06:30:00 PM 29-11-2026"
       },
       {
         "event_category": "Football",
