@@ -1,58 +1,10 @@
 {
-  "last_updated": "2026-12-01 10:24:50 UTC",
+  "last_updated": "2026-12-01 12:37:38 UTC",
   "matches": {
     "name": "Fancode Live Matches Data in Json",
     "telegram": "https://t.me/+rQTz5VL8CRpjNTZl",
-    "last update time": "03:43:23 PM 01-12-2026",
+    "last update time": "05:50:12 PM 01-12-2026",
     "matches": [
-      {
-        "event_category": "Cricket",
-        "match_id": 4251062,
-        "title": "Gulf Giants vs Sharjah Warriorz (DP World ILT20 2026)",
-        "match_name": "Gulf Giants vs Sharjah Warriorz",
-        "event_name": "DP World ILT20 2026",
-        "src": "https://www.fancode.com/skillup-uploads/cms-media/4251062_53162_GG_SW_FC-WEB.jpg",
-        "team_1": "Gulf Giants",
-        "team_2": "Sharjah Warriorz",
-        "status": "UPCOMING",
-        "startTime": "08:00:00 PM 01-12-2026"
-      },
-      {
-        "event_category": "Football",
-        "match_id": 4248771,
-        "title": "Johor Darul Ta'zim vs Daejeon Hana Citizen FC (AFC Champions League Elite 2026-27)",
-        "match_name": "Johor Darul Ta'zim vs Daejeon Hana Citizen FC",
-        "event_name": "AFC Champions League Elite 2026-27",
-        "src": "https://www.fancode.com/skillup-uploads/cms-media/4248771_53053_JDT_DAC_fc-web.jpg",
-        "team_1": "Johor Darul Ta'zim",
-        "team_2": "Daejeon Hana Citizen FC",
-        "status": "UPCOMING",
-        "startTime": "05:45:00 PM 01-12-2026"
-      },
-      {
-        "event_category": "Football",
-        "match_id": 4248772,
-        "title": "Beijing Guoan vs Ratchaburi (AFC Champions League Elite 2026-27)",
-        "match_name": "Beijing Guoan vs Ratchaburi",
-        "event_name": "AFC Champions League Elite 2026-27",
-        "src": "https://www.fancode.com/skillup-uploads/cms-media/4248772_53053_BEI_RAT_fc-web.jpg",
-        "team_1": "Beijing Guoan",
-        "team_2": "Ratchaburi",
-        "status": "UPCOMING",
-        "startTime": "05:45:00 PM 01-12-2026"
-      },
-      {
-        "event_category": "Football",
-        "match_id": 4248773,
-        "title": "Buriram United vs Kyoto Sanga (AFC Champions League Elite 2026-27)",
-        "match_name": "Buriram United vs Kyoto Sanga",
-        "event_name": "AFC Champions League Elite 2026-27",
-        "src": "https://www.fancode.com/skillup-uploads/cms-media/4248773_53053_BU_KYS_fc-web.jpg",
-        "team_1": "Buriram United",
-        "team_2": "Kyoto Sanga",
-        "status": "UPCOMING",
-        "startTime": "05:45:00 PM 01-12-2026"
-      },
       {
         "event_category": "Cricket",
         "match_id": 4250647,
@@ -64,6 +16,18 @@
         "team_2": "England",
         "status": "UPCOMING",
         "startTime": "01:45:00 PM 02-12-2026"
+      },
+      {
+        "event_category": "Cricket",
+        "match_id": 4251062,
+        "title": "Gulf Giants vs Sharjah Warriorz (DP World ILT20 2026)",
+        "match_name": "Gulf Giants vs Sharjah Warriorz",
+        "event_name": "DP World ILT20 2026",
+        "src": "https://www.fancode.com/skillup-uploads/cms-media/4251062_53162_GG_SW_FC-WEB.jpg",
+        "team_1": "Gulf Giants",
+        "team_2": "Sharjah Warriorz",
+        "status": "UPCOMING",
+        "startTime": "08:00:00 PM 01-12-2026"
       },
       {
         "event_category": "Football",
@@ -150,18 +114,6 @@
         "startTime": "05:45:00 PM 02-12-2026"
       },
       {
-        "event_category": "Golf",
-        "match_id": 4250618,
-        "title": "NY vs DET vs Palm Beach Gardens, FL (WTGL 2026)",
-        "match_name": "NY vs DET",
-        "event_name": "WTGL 2026",
-        "src": "https://www.fancode.com/skillup-uploads/cms-media/7_web.png",
-        "team_1": "NY vs DET",
-        "team_2": "Palm Beach Gardens, FL",
-        "status": "UPCOMING",
-        "startTime": "06:30:00 AM 02-12-2026"
-      },
-      {
         "event_category": "Cricket",
         "match_id": 4251064,
         "title": "Dubai Capitals vs MI Emirates (DP World ILT20 2026)",
@@ -184,6 +136,18 @@
         "team_2": "Danube Titans  Women",
         "status": "UPCOMING",
         "startTime": "08:30:00 PM 02-12-2026"
+      },
+      {
+        "event_category": "Golf",
+        "match_id": 4250618,
+        "title": "NY vs DET vs Palm Beach Gardens, FL (WTGL 2026)",
+        "match_name": "NY vs DET",
+        "event_name": "WTGL 2026",
+        "src": "https://www.fancode.com/skillup-uploads/cms-media/7_web.png",
+        "team_1": "NY vs DET",
+        "team_2": "Palm Beach Gardens, FL",
+        "status": "UPCOMING",
+        "startTime": "06:30:00 AM 02-12-2026"
       },
       {
         "event_category": "Football",
@@ -412,6 +376,30 @@
         "team_2": "Albany - New Providence, Bahamas",
         "status": "UPCOMING",
         "startTime": "11:00:00 PM 03-12-2026"
+      },
+      {
+        "event_category": "Cricket",
+        "match_id": 4251174,
+        "title": "Nepal vs Italy (ICC Cricket World Cup Qualifiers Playoff, 2026)",
+        "match_name": "Nepal vs Italy",
+        "event_name": "ICC Cricket World Cup Qualifiers Playoff, 2026",
+        "src": "https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_cricket-old.jpg",
+        "team_1": "Nepal",
+        "team_2": "Italy",
+        "status": "UPCOMING",
+        "startTime": "08:45:00 AM 04-12-2026"
+      },
+      {
+        "event_category": "Cricket",
+        "match_id": 4251175,
+        "title": "Namibia vs Uganda (ICC Cricket World Cup Qualifiers Playoff, 2026)",
+        "match_name": "Namibia vs Uganda",
+        "event_name": "ICC Cricket World Cup Qualifiers Playoff, 2026",
+        "src": "https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_cricket-old.jpg",
+        "team_1": "Namibia",
+        "team_2": "Uganda",
+        "status": "UPCOMING",
+        "startTime": "08:45:00 AM 04-12-2026"
       }
     ]
   }
