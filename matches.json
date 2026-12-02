@@ -1,9 +1,9 @@
 {
-  "last_updated": "2026-12-02 15:40:45 UTC",
+  "last_updated": "2026-12-02 17:35:23 UTC",
   "matches": {
     "name": "Fancode Live Matches Data in Json",
     "telegram": "https://t.me/+rQTz5VL8CRpjNTZl",
-    "last update time": "09:04:30 PM 02-12-2026",
+    "last update time": "10:56:11 PM 02-12-2026",
     "matches": [
       {
         "event_category": "Cricket",
@@ -52,18 +52,6 @@
         "team_2": "Brisbane Heat Women",
         "status": "UPCOMING",
         "startTime": "01:40:00 PM 03-12-2026"
-      },
-      {
-        "event_category": "Football",
-        "match_id": 4250742,
-        "title": "Bayer 04 Leverkusen vs RB Leipzig (DFB Pokal 2026-27)",
-        "match_name": "Bayer 04 Leverkusen vs RB Leipzig",
-        "event_name": "DFB Pokal 2026-27",
-        "src": "https://www.fancode.com/skillup-uploads/cms-media/4250742_53043_LEV_LEP_FC-WEB.jpg",
-        "team_1": "Bayer 04 Leverkusen",
-        "team_2": "RB Leipzig",
-        "status": "UPCOMING",
-        "startTime": "10:30:00 PM 02-12-2026"
       },
       {
         "event_category": "Football",
