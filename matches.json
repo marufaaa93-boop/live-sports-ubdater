@@ -1,9 +1,9 @@
 {
-  "last_updated": "2026-12-02 17:35:23 UTC",
+  "last_updated": "2026-12-02 19:32:17 UTC",
   "matches": {
     "name": "Fancode Live Matches Data in Json",
     "telegram": "https://t.me/+rQTz5VL8CRpjNTZl",
-    "last update time": "10:56:11 PM 02-12-2026",
+    "last update time": "12:40:12 AM 03-12-2026",
     "matches": [
       {
         "event_category": "Cricket",
@@ -52,18 +52,6 @@
         "team_2": "Brisbane Heat Women",
         "status": "UPCOMING",
         "startTime": "01:40:00 PM 03-12-2026"
-      },
-      {
-        "event_category": "Football",
-        "match_id": 4247791,
-        "title": "Real Sociedad vs Real Madrid (LALIGA 2026-27)",
-        "match_name": "Real Sociedad vs Real Madrid",
-        "event_name": "LALIGA 2026-27",
-        "src": "https://www.fancode.com/skillup-uploads/cms-media/4247791_53004_RS_RM_FC-Web.png",
-        "team_1": "Real Sociedad",
-        "team_2": "Real Madrid",
-        "status": "UPCOMING",
-        "startTime": "11:30:00 PM 02-12-2026"
       },
       {
         "event_category": "Football",
@@ -448,6 +436,18 @@
         "team_2": "Albany - New Providence, Bahamas",
         "status": "UPCOMING",
         "startTime": "11:00:00 PM 04-12-2026"
+      },
+      {
+        "event_category": "Cricket",
+        "match_id": 4251176,
+        "title": "United Arab Emirates vs Jersey (ICC Cricket World Cup Qualifiers Playoff, 2026)",
+        "match_name": "United Arab Emirates vs Jersey",
+        "event_name": "ICC Cricket World Cup Qualifiers Playoff, 2026",
+        "src": "https://www.fancode.com/skillup-uploads/cms-media/Cricket_FC-Web12.png",
+        "team_1": "United Arab Emirates",
+        "team_2": "Jersey",
+        "status": "UPCOMING",
+        "startTime": "08:45:00 AM 05-12-2026"
       }
     ]
   }
