@@ -1,22 +1,10 @@
 {
-  "last_updated": "2026-12-02 23:31:24 UTC",
+  "last_updated": "2026-12-03 01:35:54 UTC",
   "matches": {
     "name": "Fancode Live Matches Data in Json",
     "telegram": "https://t.me/+rQTz5VL8CRpjNTZl",
-    "last update time": "04:57:11 AM 03-12-2026",
+    "last update time": "06:51:01 AM 03-12-2026",
     "matches": [
-      {
-        "event_category": "Cricket",
-        "match_id": 4249679,
-        "title": "South Australia vs Tasmania (Sheffield Shield, 2026/27)",
-        "match_name": "South Australia vs Tasmania",
-        "event_name": "Sheffield Shield, 2026/27",
-        "src": "https://www.fancode.com/skillup-uploads/cms-media/4249679_53087_SAU_TAS_FC-WEB.jpg",
-        "team_1": "South Australia",
-        "team_2": "Tasmania",
-        "status": "UPCOMING",
-        "startTime": "05:30:00 AM 03-12-2026"
-      },
       {
         "event_category": "Cricket",
         "match_id": 4250428,
@@ -258,18 +246,6 @@
         "startTime": "06:25:00 PM 04-12-2026"
       },
       {
-        "event_category": "Formula 1",
-        "match_id": 139527,
-        "title": "Practice 1 vs Yas Marina Circuit (F1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2026)",
-        "match_name": "Practice 1",
-        "event_name": "F1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2026",
-        "src": "https://www.fancode.com/skillup-uploads/cms-media/F1-ETIHAD-AIRWAYS-ABU-DHABI-GRAND-PRIX-2026-web.png",
-        "team_1": "Practice 1",
-        "team_2": "Yas Marina Circuit",
-        "status": "UPCOMING",
-        "startTime": "03:00:00 PM 04-12-2026"
-      },
-      {
         "event_category": "Cricket",
         "match_id": 4251066,
         "title": "Desert Vipers vs Sharjah Warriorz (DP World ILT20 2026)",
@@ -280,6 +256,18 @@
         "team_2": "Sharjah Warriorz",
         "status": "UPCOMING",
         "startTime": "08:00:00 PM 04-12-2026"
+      },
+      {
+        "event_category": "Formula 1",
+        "match_id": 139527,
+        "title": "Practice 1 vs Yas Marina Circuit (F1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2026)",
+        "match_name": "Practice 1",
+        "event_name": "F1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2026",
+        "src": "https://www.fancode.com/skillup-uploads/cms-media/F1-ETIHAD-AIRWAYS-ABU-DHABI-GRAND-PRIX-2026-web.png",
+        "team_1": "Practice 1",
+        "team_2": "Yas Marina Circuit",
+        "status": "UPCOMING",
+        "startTime": "03:00:00 PM 04-12-2026"
       },
       {
         "event_category": "Cricket",
@@ -318,18 +306,6 @@
         "startTime": "12:35:00 PM 04-12-2026"
       },
       {
-        "event_category": "Formula 1",
-        "match_id": 139528,
-        "title": "Practice 2 vs Yas Marina Circuit (F1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2026)",
-        "match_name": "Practice 2",
-        "event_name": "F1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2026",
-        "src": "https://www.fancode.com/skillup-uploads/cms-media/F1-ETIHAD-AIRWAYS-ABU-DHABI-GRAND-PRIX-2026-web.png",
-        "team_1": "Practice 2",
-        "team_2": "Yas Marina Circuit",
-        "status": "UPCOMING",
-        "startTime": "06:30:00 PM 04-12-2026"
-      },
-      {
         "event_category": "Football",
         "match_id": 4250980,
         "title": "Al-Nassr FC vs Al-Qadsiah FC (Roshn Saudi League 2026-2027)",
@@ -340,6 +316,18 @@
         "team_2": "Al-Qadsiah FC",
         "status": "UPCOMING",
         "startTime": "11:00:00 PM 04-12-2026"
+      },
+      {
+        "event_category": "Formula 1",
+        "match_id": 139528,
+        "title": "Practice 2 vs Yas Marina Circuit (F1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2026)",
+        "match_name": "Practice 2",
+        "event_name": "F1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2026",
+        "src": "https://www.fancode.com/skillup-uploads/cms-media/F1-ETIHAD-AIRWAYS-ABU-DHABI-GRAND-PRIX-2026-web.png",
+        "team_1": "Practice 2",
+        "team_2": "Yas Marina Circuit",
+        "status": "UPCOMING",
+        "startTime": "06:30:00 PM 04-12-2026"
       },
       {
         "event_category": "Motorsports",
