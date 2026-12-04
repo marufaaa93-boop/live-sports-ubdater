@@ -1,9 +1,9 @@
 {
-  "last_updated": "2026-12-04 19:37:25 UTC",
+  "last_updated": "2026-12-04 20:28:58 UTC",
   "matches": {
     "name": "Fancode Live Matches Data in Json",
     "telegram": "https://t.me/+rQTz5VL8CRpjNTZl",
-    "last update time": "12:56:05 AM 05-12-2026",
+    "last update time": "01:48:24 AM 05-12-2026",
     "matches": [
       {
         "event_category": "Cricket",
@@ -52,30 +52,6 @@
         "team_2": "Perth Scorchers Women",
         "status": "UPCOMING",
         "startTime": "01:50:00 PM 05-12-2026"
-      },
-      {
-        "event_category": "Football",
-        "match_id": 4247716,
-        "title": "Deportivo Alaves vs RCD Espanyol (LALIGA 2026-27)",
-        "match_name": "Deportivo Alaves vs RCD Espanyol",
-        "event_name": "LALIGA 2026-27",
-        "src": "https://www.fancode.com/skillup-uploads/cms-media/4247716_53004_ALA_ESL_FC-Web.png",
-        "team_1": "Deportivo Alaves",
-        "team_2": "RCD Espanyol",
-        "status": "UPCOMING",
-        "startTime": "01:30:00 AM 05-12-2026"
-      },
-      {
-        "event_category": "Football",
-        "match_id": 4250020,
-        "title": "Sheffield United F.C. vs West Ham United (EFL Championship 2026-27)",
-        "match_name": "Sheffield United F.C. vs West Ham United",
-        "event_name": "EFL Championship 2026-27",
-        "src": "https://www.fancode.com/skillup-uploads/cms-media/4250020_52993_SHF_WHU_fc-web.jpg",
-        "team_1": "Sheffield United F.C.",
-        "team_2": "West Ham United",
-        "status": "UPCOMING",
-        "startTime": "01:30:00 AM 05-12-2026"
       },
       {
         "event_category": "Cricket",
