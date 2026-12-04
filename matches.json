@@ -1,22 +1,10 @@
 {
-  "last_updated": "2026-12-04 22:16:28 UTC",
+  "last_updated": "2026-12-04 23:20:59 UTC",
   "matches": {
     "name": "Fancode Live Matches Data in Json",
     "telegram": "https://t.me/+rQTz5VL8CRpjNTZl",
-    "last update time": "03:42:16 AM 05-12-2026",
+    "last update time": "04:43:39 AM 05-12-2026",
     "matches": [
-      {
-        "event_category": "Cricket",
-        "match_id": 4249677,
-        "title": "New South Wales vs Western Australia (Sheffield Shield, 2026/27)",
-        "match_name": "New South Wales vs Western Australia",
-        "event_name": "Sheffield Shield, 2026/27",
-        "src": "https://www.fancode.com/skillup-uploads/cms-media/4249677_53087_NSW_WAU_FC-WEB.jpg",
-        "team_1": "New South Wales",
-        "team_2": "Western Australia",
-        "status": "PAUSED",
-        "startTime": "05:00:00 AM 03-12-2026"
-      },
       {
         "event_category": "Cricket",
         "match_id": 4249678,
@@ -282,18 +270,6 @@
         "startTime": "07:30:00 PM 05-12-2026"
       },
       {
-        "event_category": "Golf",
-        "match_id": 4251154,
-        "title": "Day 3 - World Feed vs Albany - New Providence, Bahamas (Hero World Challenge 2026)",
-        "match_name": "Day 3 - World Feed",
-        "event_name": "Hero World Challenge 2026",
-        "src": "https://www.fancode.com/skillup-uploads/cms-media/Hero-World-Challenge_fc-web.jpg",
-        "team_1": "Day 3 - World Feed",
-        "team_2": "Albany - New Providence, Bahamas",
-        "status": "UPCOMING",
-        "startTime": "10:30:00 PM 05-12-2026"
-      },
-      {
         "event_category": "Cricket",
         "match_id": 4251178,
         "title": "Nepal vs Uganda (ICC Cricket World Cup Qualifiers Playoff, 2026)",
@@ -316,6 +292,18 @@
         "team_2": "Namibia",
         "status": "UPCOMING",
         "startTime": "08:45:00 AM 06-12-2026"
+      },
+      {
+        "event_category": "Golf",
+        "match_id": 4251154,
+        "title": "Day 3 - World Feed vs Albany - New Providence, Bahamas (Hero World Challenge 2026)",
+        "match_name": "Day 3 - World Feed",
+        "event_name": "Hero World Challenge 2026",
+        "src": "https://www.fancode.com/skillup-uploads/cms-media/Hero-World-Challenge_fc-web.jpg",
+        "team_1": "Day 3 - World Feed",
+        "team_2": "Albany - New Providence, Bahamas",
+        "status": "UPCOMING",
+        "startTime": "10:30:00 PM 05-12-2026"
       },
       {
         "event_category": "Football",
@@ -460,6 +448,30 @@
         "team_2": "Yas Marina Circuit",
         "status": "UPCOMING",
         "startTime": "06:30:00 PM 06-12-2026"
+      },
+      {
+        "event_category": "Football",
+        "match_id": 4247711,
+        "title": "Getafe CF vs Valencia CF (LALIGA 2026-27)",
+        "match_name": "Getafe CF vs Valencia CF",
+        "event_name": "LALIGA 2026-27",
+        "src": "https://www.fancode.com/skillup-uploads/cms-media/4247711_53004_GEF_VAL_FC-Web.png",
+        "team_1": "Getafe CF",
+        "team_2": "Valencia CF",
+        "status": "UPCOMING",
+        "startTime": "11:00:00 PM 06-12-2026"
+      },
+      {
+        "event_category": "Football",
+        "match_id": 4251171,
+        "title": "Sporting de Gijón vs Granada (LALIGA Hypermotion 2026-27)",
+        "match_name": "Sporting de Gijón vs Granada",
+        "event_name": "LALIGA Hypermotion 2026-27",
+        "src": "https://images.fancode.com/aig/match/v1795678540546/4251171_CASACARDS_APP.png",
+        "team_1": "Sporting de Gijón",
+        "team_2": "Granada",
+        "status": "UPCOMING",
+        "startTime": "11:00:00 PM 06-12-2026"
       }
     ]
   }
