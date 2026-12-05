@@ -1,33 +1,33 @@
 {
-  "last_updated": "2026-12-05 06:51:26 UTC",
+  "last_updated": "2026-12-05 08:09:21 UTC",
   "matches": {
     "name": "Fancode Live Matches Data in Json",
     "telegram": "https://t.me/+rQTz5VL8CRpjNTZl",
-    "last update time": "12:09:48 PM 05-12-2026",
+    "last update time": "01:33:17 PM 05-12-2026",
     "matches": [
       {
         "event_category": "Cricket",
-        "match_id": 4250429,
-        "title": "Sydney Sixers Women vs Perth Scorchers Women (Women's Big Bash League, 2026)",
-        "match_name": "Sydney Sixers Women vs Perth Scorchers Women",
-        "event_name": "Women's Big Bash League, 2026",
-        "src": "https://www.fancode.com/skillup-uploads/cms-media/WBBL_1796304689833.jpg",
-        "team_1": "Sydney Sixers Women",
-        "team_2": "Perth Scorchers Women",
-        "status": "UPCOMING",
-        "startTime": "01:50:00 PM 05-12-2026"
+        "match_id": 4249677,
+        "title": "New South Wales vs Western Australia (Sheffield Shield, 2026/27)",
+        "match_name": "New South Wales vs Western Australia",
+        "event_name": "Sheffield Shield, 2026/27",
+        "src": "https://www.fancode.com/skillup-uploads/cms-media/4249677_53087_NSW_WAU_FC-WEB.jpg",
+        "team_1": "New South Wales",
+        "team_2": "Western Australia",
+        "status": "PAUSED",
+        "startTime": "05:00:00 AM 03-12-2026"
       },
       {
         "event_category": "Cricket",
-        "match_id": 4251320,
-        "title": "Nepal A vs Thailand (Gelephu Men's T20I Series 2026)",
-        "match_name": "Nepal A vs Thailand",
-        "event_name": "Gelephu Men's T20I Series 2026",
-        "src": "https://www.fancode.com/skillup-uploads/cms-media/4251320_53177_NEP-A_THA_fc-web.jpg",
-        "team_1": "Nepal A",
-        "team_2": "Thailand",
-        "status": "UPCOMING",
-        "startTime": "01:00:00 PM 05-12-2026"
+        "match_id": 4249679,
+        "title": "South Australia vs Tasmania (Sheffield Shield, 2026/27)",
+        "match_name": "South Australia vs Tasmania",
+        "event_name": "Sheffield Shield, 2026/27",
+        "src": "https://www.fancode.com/skillup-uploads/cms-media/4249679_53087_SAU_TAS_FC-WEB.jpg",
+        "team_1": "South Australia",
+        "team_2": "Tasmania",
+        "status": "PAUSED",
+        "startTime": "05:30:00 AM 03-12-2026"
       },
       {
         "event_category": "Cricket",
@@ -138,18 +138,6 @@
         "startTime": "01:30:00 AM 06-12-2026"
       },
       {
-        "event_category": "Football",
-        "match_id": 4251169,
-        "title": "CE Sabadell vs Eibar (LALIGA Hypermotion 2026-27)",
-        "match_name": "CE Sabadell vs Eibar",
-        "event_name": "LALIGA Hypermotion 2026-27",
-        "src": "https://images.fancode.com/aig/match/v1795678540543/4251169_CASACARDS_APP.png",
-        "team_1": "CE Sabadell",
-        "team_2": "Eibar",
-        "status": "UPCOMING",
-        "startTime": "08:45:00 PM 05-12-2026"
-      },
-      {
         "event_category": "Cricket",
         "match_id": 4251178,
         "title": "Nepal vs Uganda (ICC Cricket World Cup Qualifiers Playoff, 2026)",
@@ -175,6 +163,18 @@
       },
       {
         "event_category": "Football",
+        "match_id": 4251169,
+        "title": "CE Sabadell vs Eibar (LALIGA Hypermotion 2026-27)",
+        "match_name": "CE Sabadell vs Eibar",
+        "event_name": "LALIGA Hypermotion 2026-27",
+        "src": "https://images.fancode.com/aig/match/v1795678540543/4251169_CASACARDS_APP.png",
+        "team_1": "CE Sabadell",
+        "team_2": "Eibar",
+        "status": "UPCOMING",
+        "startTime": "08:45:00 PM 05-12-2026"
+      },
+      {
+        "event_category": "Football",
         "match_id": 4249866,
         "title": "Western Sydney Wanderers vs Perth Glory (A-League 2026-27)",
         "match_name": "Western Sydney Wanderers vs Perth Glory",
@@ -184,6 +184,30 @@
         "team_2": "Perth Glory",
         "status": "UPCOMING",
         "startTime": "02:15:00 PM 05-12-2026"
+      },
+      {
+        "event_category": "Cricket",
+        "match_id": 4251068,
+        "title": "MI Emirates vs Sharjah Warriorz (DP World ILT20 2026)",
+        "match_name": "MI Emirates vs Sharjah Warriorz",
+        "event_name": "DP World ILT20 2026",
+        "src": "https://www.fancode.com/skillup-uploads/cms-media/4251068_53162_MIE_SW_FC-WEB.jpg",
+        "team_1": "MI Emirates",
+        "team_2": "Sharjah Warriorz",
+        "status": "UPCOMING",
+        "startTime": "03:30:00 PM 06-12-2026"
+      },
+      {
+        "event_category": "Cricket",
+        "match_id": 4251093,
+        "title": "Muscat Thunderers vs Yalla Shabab Giants (Oman D20 2026)",
+        "match_name": "Muscat Thunderers vs Yalla Shabab Giants",
+        "event_name": "Oman D20 2026",
+        "src": "https://www.fancode.com/skillup-uploads/cms-media/4251093_53163_MUT_YSG_fc-web.jpg",
+        "team_1": "Muscat Thunderers",
+        "team_2": "Yalla Shabab Giants",
+        "status": "UPCOMING",
+        "startTime": "04:00:00 PM 06-12-2026"
       },
       {
         "event_category": "Formula 1",
@@ -234,28 +258,16 @@
         "startTime": "10:30:00 PM 05-12-2026"
       },
       {
-        "event_category": "Cricket",
-        "match_id": 4251068,
-        "title": "MI Emirates vs Sharjah Warriorz (DP World ILT20 2026)",
-        "match_name": "MI Emirates vs Sharjah Warriorz",
-        "event_name": "DP World ILT20 2026",
-        "src": "https://www.fancode.com/skillup-uploads/cms-media/4251068_53162_MIE_SW_FC-WEB.jpg",
-        "team_1": "MI Emirates",
-        "team_2": "Sharjah Warriorz",
+        "event_category": "Football",
+        "match_id": 4250023,
+        "title": "Burnley vs Preston North End F.C. (EFL Championship 2026-27)",
+        "match_name": "Burnley vs Preston North End F.C.",
+        "event_name": "EFL Championship 2026-27",
+        "src": "https://www.fancode.com/skillup-uploads/cms-media/4250023_52993_BUR_PST_fc-web.jpg",
+        "team_1": "Burnley",
+        "team_2": "Preston North End F.C.",
         "status": "UPCOMING",
-        "startTime": "03:30:00 PM 06-12-2026"
-      },
-      {
-        "event_category": "Cricket",
-        "match_id": 4251093,
-        "title": "Muscat Thunderers vs Yalla Shabab Giants (Oman D20 2026)",
-        "match_name": "Muscat Thunderers vs Yalla Shabab Giants",
-        "event_name": "Oman D20 2026",
-        "src": "https://www.fancode.com/skillup-uploads/cms-media/4251093_53163_MUT_YSG_fc-web.jpg",
-        "team_1": "Muscat Thunderers",
-        "team_2": "Yalla Shabab Giants",
-        "status": "UPCOMING",
-        "startTime": "04:00:00 PM 06-12-2026"
+        "startTime": "05:30:00 PM 06-12-2026"
       },
       {
         "event_category": "Football",
@@ -268,18 +280,6 @@
         "team_2": "Adelaide United",
         "status": "UPCOMING",
         "startTime": "07:30:00 AM 06-12-2026"
-      },
-      {
-        "event_category": "Football",
-        "match_id": 4250023,
-        "title": "Burnley vs Preston North End F.C. (EFL Championship 2026-27)",
-        "match_name": "Burnley vs Preston North End F.C.",
-        "event_name": "EFL Championship 2026-27",
-        "src": "https://www.fancode.com/skillup-uploads/cms-media/4250023_52993_BUR_PST_fc-web.jpg",
-        "team_1": "Burnley",
-        "team_2": "Preston North End F.C.",
-        "status": "UPCOMING",
-        "startTime": "05:30:00 PM 06-12-2026"
       },
       {
         "event_category": "Football",
@@ -330,18 +330,6 @@
         "startTime": "08:30:00 PM 06-12-2026"
       },
       {
-        "event_category": "Motorsports",
-        "match_id": 139665,
-        "title": "Feature Race vs Yas Island (F2 ABU DHABI 2026)",
-        "match_name": "Feature Race",
-        "event_name": "F2 ABU DHABI 2026",
-        "src": "https://www.fancode.com/skillup-uploads/cms-media/Formula2_old_Match_card_1795686330431.jpg",
-        "team_1": "Feature Race",
-        "team_2": "Yas Island",
-        "status": "UPCOMING",
-        "startTime": "02:45:00 PM 06-12-2026"
-      },
-      {
         "event_category": "Football",
         "match_id": 4247713,
         "title": "Athletic Club vs Real Madrid (LALIGA 2026-27)",
@@ -352,6 +340,18 @@
         "team_2": "Real Madrid",
         "status": "UPCOMING",
         "startTime": "08:45:00 PM 06-12-2026"
+      },
+      {
+        "event_category": "Motorsports",
+        "match_id": 139665,
+        "title": "Feature Race vs Yas Island (F2 ABU DHABI 2026)",
+        "match_name": "Feature Race",
+        "event_name": "F2 ABU DHABI 2026",
+        "src": "https://www.fancode.com/skillup-uploads/cms-media/Formula2_old_Match_card_1795686330431.jpg",
+        "team_1": "Feature Race",
+        "team_2": "Yas Island",
+        "status": "UPCOMING",
+        "startTime": "02:45:00 PM 06-12-2026"
       },
       {
         "event_category": "Football",
@@ -412,6 +412,18 @@
         "team_2": "Real Betis",
         "status": "UPCOMING",
         "startTime": "01:30:00 AM 07-12-2026"
+      },
+      {
+        "event_category": "Golf",
+        "match_id": 4251155,
+        "title": "Day 4 - World Feed vs Albany - New Providence, Bahamas (Hero World Challenge 2026)",
+        "match_name": "Day 4 - World Feed",
+        "event_name": "Hero World Challenge 2026",
+        "src": "https://www.fancode.com/skillup-uploads/cms-media/Hero-World-Challenge_fc-web.jpg",
+        "team_1": "Day 4 - World Feed",
+        "team_2": "Albany - New Providence, Bahamas",
+        "status": "UPCOMING",
+        "startTime": "10:00:00 PM 06-12-2026"
       }
     ]
   }
