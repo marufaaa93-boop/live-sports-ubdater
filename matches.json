@@ -1,22 +1,10 @@
 {
-  "last_updated": "2026-12-05 22:39:14 UTC",
+  "last_updated": "2026-12-05 23:24:13 UTC",
   "matches": {
     "name": "Fancode Live Matches Data in Json",
     "telegram": "https://t.me/+rQTz5VL8CRpjNTZl",
-    "last update time": "03:58:51 AM 06-12-2026",
+    "last update time": "04:49:40 AM 06-12-2026",
     "matches": [
-      {
-        "event_category": "Cricket",
-        "match_id": 4249677,
-        "title": "New South Wales vs Western Australia (Sheffield Shield, 2026/27)",
-        "match_name": "New South Wales vs Western Australia",
-        "event_name": "Sheffield Shield, 2026/27",
-        "src": "https://www.fancode.com/skillup-uploads/cms-media/4249677_53087_NSW_WAU_FC-WEB.jpg",
-        "team_1": "New South Wales",
-        "team_2": "Western Australia",
-        "status": "PAUSED",
-        "startTime": "05:00:00 AM 03-12-2026"
-      },
       {
         "event_category": "Cricket",
         "match_id": 4249679,
@@ -234,18 +222,6 @@
         "startTime": "06:30:00 PM 06-12-2026"
       },
       {
-        "event_category": "Golf",
-        "match_id": 4251155,
-        "title": "Day 4 - World Feed vs Albany - New Providence, Bahamas (Hero World Challenge 2026)",
-        "match_name": "Day 4 - World Feed",
-        "event_name": "Hero World Challenge 2026",
-        "src": "https://www.fancode.com/skillup-uploads/cms-media/Hero-World-Challenge_fc-web.jpg",
-        "team_1": "Day 4 - World Feed",
-        "team_2": "Albany - New Providence, Bahamas",
-        "status": "UPCOMING",
-        "startTime": "10:00:00 PM 06-12-2026"
-      },
-      {
         "event_category": "Cricket",
         "match_id": 4251180,
         "title": "Kuwait vs Jersey (ICC Cricket World Cup Qualifiers Playoff, 2026)",
@@ -280,6 +256,18 @@
         "team_2": "Bahrain",
         "status": "UPCOMING",
         "startTime": "09:00:00 AM 07-12-2026"
+      },
+      {
+        "event_category": "Golf",
+        "match_id": 4251155,
+        "title": "Day 4 - World Feed vs Albany - New Providence, Bahamas (Hero World Challenge 2026)",
+        "match_name": "Day 4 - World Feed",
+        "event_name": "Hero World Challenge 2026",
+        "src": "https://www.fancode.com/skillup-uploads/cms-media/Hero-World-Challenge_fc-web.jpg",
+        "team_1": "Day 4 - World Feed",
+        "team_2": "Albany - New Providence, Bahamas",
+        "status": "UPCOMING",
+        "startTime": "10:00:00 PM 06-12-2026"
       },
       {
         "event_category": "Golf",
