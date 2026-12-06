@@ -1,9 +1,9 @@
 {
-  "last_updated": "2026-12-06 03:26:17 UTC",
+  "last_updated": "2026-12-06 04:29:47 UTC",
   "matches": {
     "name": "Fancode Live Matches Data in Json",
     "telegram": "https://t.me/+rQTz5VL8CRpjNTZl",
-    "last update time": "08:46:11 AM 06-12-2026",
+    "last update time": "09:48:45 AM 06-12-2026",
     "matches": [
       {
         "event_category": "Cricket",
@@ -30,18 +30,6 @@
         "startTime": "04:00:00 PM 06-12-2026"
       },
       {
-        "event_category": "Football",
-        "match_id": 4250023,
-        "title": "Burnley vs Preston North End F.C. (EFL Championship 2026-27)",
-        "match_name": "Burnley vs Preston North End F.C.",
-        "event_name": "EFL Championship 2026-27",
-        "src": "https://www.fancode.com/skillup-uploads/cms-media/4250023_52993_BUR_PST_fc-web.jpg",
-        "team_1": "Burnley",
-        "team_2": "Preston North End F.C.",
-        "status": "UPCOMING",
-        "startTime": "05:30:00 PM 06-12-2026"
-      },
-      {
         "event_category": "Cricket",
         "match_id": 4251069,
         "title": "Desert Vipers vs Dubai Capitals (DP World ILT20 2026)",
@@ -52,6 +40,18 @@
         "team_2": "Dubai Capitals",
         "status": "UPCOMING",
         "startTime": "08:00:00 PM 06-12-2026"
+      },
+      {
+        "event_category": "Football",
+        "match_id": 4250023,
+        "title": "Burnley vs Preston North End F.C. (EFL Championship 2026-27)",
+        "match_name": "Burnley vs Preston North End F.C.",
+        "event_name": "EFL Championship 2026-27",
+        "src": "https://www.fancode.com/skillup-uploads/cms-media/4250023_52993_BUR_PST_fc-web.jpg",
+        "team_1": "Burnley",
+        "team_2": "Preston North End F.C.",
+        "status": "UPCOMING",
+        "startTime": "05:30:00 PM 06-12-2026"
       },
       {
         "event_category": "Cricket",
@@ -210,18 +210,6 @@
         "startTime": "06:30:00 PM 06-12-2026"
       },
       {
-        "event_category": "Golf",
-        "match_id": 4251155,
-        "title": "Day 4 - World Feed vs Albany - New Providence, Bahamas (Hero World Challenge 2026)",
-        "match_name": "Day 4 - World Feed",
-        "event_name": "Hero World Challenge 2026",
-        "src": "https://www.fancode.com/skillup-uploads/cms-media/Hero-World-Challenge_fc-web.jpg",
-        "team_1": "Day 4 - World Feed",
-        "team_2": "Albany - New Providence, Bahamas",
-        "status": "UPCOMING",
-        "startTime": "10:00:00 PM 06-12-2026"
-      },
-      {
         "event_category": "Cricket",
         "match_id": 4251322,
         "title": "Bhutan vs Thailand (Gelephu Men's T20I Series 2026)",
@@ -235,15 +223,15 @@
       },
       {
         "event_category": "Golf",
-        "match_id": 4250619,
-        "title": "ATL vs LA vs Palm Beach Gardens, FL (WTGL 2026)",
-        "match_name": "ATL vs LA",
-        "event_name": "WTGL 2026",
-        "src": "https://www.fancode.com/skillup-uploads/cms-media/8_web.png",
-        "team_1": "ATL vs LA",
-        "team_2": "Palm Beach Gardens, FL",
+        "match_id": 4251155,
+        "title": "Day 4 - World Feed vs Albany - New Providence, Bahamas (Hero World Challenge 2026)",
+        "match_name": "Day 4 - World Feed",
+        "event_name": "Hero World Challenge 2026",
+        "src": "https://www.fancode.com/skillup-uploads/cms-media/Hero-World-Challenge_fc-web.jpg",
+        "team_1": "Day 4 - World Feed",
+        "team_2": "Albany - New Providence, Bahamas",
         "status": "UPCOMING",
-        "startTime": "05:30:00 AM 07-12-2026"
+        "startTime": "10:00:00 PM 06-12-2026"
       },
       {
         "event_category": "Cricket",
@@ -256,6 +244,18 @@
         "team_2": "Bangladesh",
         "status": "UPCOMING",
         "startTime": "05:00:00 PM 07-12-2026"
+      },
+      {
+        "event_category": "Golf",
+        "match_id": 4250619,
+        "title": "ATL vs LA vs Palm Beach Gardens, FL (WTGL 2026)",
+        "match_name": "ATL vs LA",
+        "event_name": "WTGL 2026",
+        "src": "https://www.fancode.com/skillup-uploads/cms-media/8_web.png",
+        "team_1": "ATL vs LA",
+        "team_2": "Palm Beach Gardens, FL",
+        "status": "UPCOMING",
+        "startTime": "05:30:00 AM 07-12-2026"
       },
       {
         "event_category": "Football",
