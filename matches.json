@@ -1,22 +1,10 @@
 {
-  "last_updated": "2026-12-07 18:37:58 UTC",
+  "last_updated": "2026-12-07 21:03:07 UTC",
   "matches": {
     "name": "Fancode Live Matches Data in Json",
     "telegram": "https://t.me/+rQTz5VL8CRpjNTZl",
-    "last update time": "12:00:24 AM 08-12-2026",
+    "last update time": "02:22:52 AM 08-12-2026",
     "matches": [
-      {
-        "event_category": "Football",
-        "match_id": 4247708,
-        "title": "Sevilla FC vs Malaga (LALIGA 2026-27)",
-        "match_name": "Sevilla FC vs Malaga",
-        "event_name": "LALIGA 2026-27",
-        "src": "https://www.fancode.com/skillup-uploads/cms-media/4247708_53004_SEV_MAG_FC-Web.png",
-        "team_1": "Sevilla FC",
-        "team_2": "Malaga",
-        "status": "UPCOMING",
-        "startTime": "01:30:00 AM 08-12-2026"
-      },
       {
         "event_category": "Cricket",
         "match_id": 4251323,
@@ -90,18 +78,6 @@
         "startTime": "09:30:00 PM 08-12-2026"
       },
       {
-        "event_category": "Football",
-        "match_id": 4248767,
-        "title": "Al-Ahli Saudi FC vs Shabab Al Ahli (AFC Champions League Elite 2026-27)",
-        "match_name": "Al-Ahli Saudi FC vs Shabab Al Ahli",
-        "event_name": "AFC Champions League Elite 2026-27",
-        "src": "https://www.fancode.com/skillup-uploads/cms-media/Al-Ahli-Saudi-FC-vs-Shabab-Al-Ahli-Old-card.jpg",
-        "team_1": "Al-Ahli Saudi FC",
-        "team_2": "Shabab Al Ahli",
-        "status": "UPCOMING",
-        "startTime": "11:45:00 PM 08-12-2026"
-      },
-      {
         "event_category": "Cricket",
         "match_id": 4251260,
         "title": "West Indies Women vs Pakistan Women (Pakistan Women tour of West Indies, 2026)",
@@ -112,6 +88,18 @@
         "team_2": "Pakistan Women",
         "status": "UPCOMING",
         "startTime": "04:00:00 AM 09-12-2026"
+      },
+      {
+        "event_category": "Football",
+        "match_id": 4248767,
+        "title": "Al-Ahli Saudi FC vs Shabab Al Ahli (AFC Champions League Elite 2026-27)",
+        "match_name": "Al-Ahli Saudi FC vs Shabab Al Ahli",
+        "event_name": "AFC Champions League Elite 2026-27",
+        "src": "https://www.fancode.com/skillup-uploads/cms-media/Al-Ahli-Saudi-FC-vs-Shabab-Al-Ahli-Old-card.jpg",
+        "team_1": "Al-Ahli Saudi FC",
+        "team_2": "Shabab Al Ahli",
+        "status": "UPCOMING",
+        "startTime": "11:45:00 PM 08-12-2026"
       },
       {
         "event_category": "Football",
@@ -234,18 +222,6 @@
         "startTime": "01:00:00 PM 09-12-2026"
       },
       {
-        "event_category": "Hockey",
-        "match_id": 4251420,
-        "title": "China Women vs Great Britain Women (FIH Pro League Women's Season 8 2026)",
-        "match_name": "China Women vs Great Britain Women",
-        "event_name": "FIH Pro League Women's Season 8 2026",
-        "src": "https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_Hockey-old-copy-2.jpg",
-        "team_1": "China Women",
-        "team_2": "Great Britain Women",
-        "status": "UPCOMING",
-        "startTime": "06:00:00 AM 09-12-2026"
-      },
-      {
         "event_category": "Cricket",
         "match_id": 4250924,
         "title": "Danube Titans  Women vs Sohar Smashers Women (Oman Women's D20, 2026)",
@@ -256,6 +232,18 @@
         "team_2": "Sohar Smashers Women",
         "status": "UPCOMING",
         "startTime": "04:00:00 PM 09-12-2026"
+      },
+      {
+        "event_category": "Hockey",
+        "match_id": 4251420,
+        "title": "China Women vs Great Britain Women (FIH Pro League Women's Season 8 2026)",
+        "match_name": "China Women vs Great Britain Women",
+        "event_name": "FIH Pro League Women's Season 8 2026",
+        "src": "https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_Hockey-old-copy-2.jpg",
+        "team_1": "China Women",
+        "team_2": "Great Britain Women",
+        "status": "UPCOMING",
+        "startTime": "06:00:00 AM 09-12-2026"
       },
       {
         "event_category": "Badminton",
@@ -388,6 +376,78 @@
         "team_2": "Reggio Calabria, Italy",
         "status": "UPCOMING",
         "startTime": "02:00:00 PM 09-12-2026"
+      },
+      {
+        "event_category": "Football",
+        "match_id": 4247645,
+        "title": "Rayo Vallecano vs Athletic Club (LALIGA 2026-27)",
+        "match_name": "Rayo Vallecano vs Athletic Club",
+        "event_name": "LALIGA 2026-27",
+        "src": "https://www.fancode.com/skillup-uploads/cms-media/4247645_53004_RVL_ATH_FC-Web_1795771423618.png",
+        "team_1": "Rayo Vallecano",
+        "team_2": "Athletic Club",
+        "status": "UPCOMING",
+        "startTime": "12:30:00 AM 10-12-2026"
+      },
+      {
+        "event_category": "Football",
+        "match_id": 4250025,
+        "title": "Southampton F.C. vs Burnley (EFL Championship 2026-27)",
+        "match_name": "Southampton F.C. vs Burnley",
+        "event_name": "EFL Championship 2026-27",
+        "src": "https://www.fancode.com/skillup-uploads/cms-media/4250025_52993_SOU_BUR_fc-web.jpg",
+        "team_1": "Southampton F.C.",
+        "team_2": "Burnley",
+        "status": "UPCOMING",
+        "startTime": "01:30:00 AM 10-12-2026"
+      },
+      {
+        "event_category": "Football",
+        "match_id": 4250588,
+        "title": "Castellón vs Eibar (LALIGA Hypermotion 2026-27)",
+        "match_name": "Castellón vs Eibar",
+        "event_name": "LALIGA Hypermotion 2026-27",
+        "src": "https://images.fancode.com/aig/match/v1795678540542/4250588_CASACARDS_APP.png",
+        "team_1": "Castellón",
+        "team_2": "Eibar",
+        "status": "UPCOMING",
+        "startTime": "01:30:00 AM 10-12-2026"
+      },
+      {
+        "event_category": "Football",
+        "match_id": 4250590,
+        "title": "FC Andorra vs RCD Mallorca (LALIGA Hypermotion 2026-27)",
+        "match_name": "FC Andorra vs RCD Mallorca",
+        "event_name": "LALIGA Hypermotion 2026-27",
+        "src": "https://images.fancode.com/aig/match/v1795678540521/4250590_CASACARDS_APP.png",
+        "team_1": "FC Andorra",
+        "team_2": "RCD Mallorca",
+        "status": "UPCOMING",
+        "startTime": "01:30:00 AM 10-12-2026"
+      },
+      {
+        "event_category": "Hockey",
+        "match_id": 4251351,
+        "title": "Argentina vs France (FIH Pro League Men's Season 8 2026)",
+        "match_name": "Argentina vs France",
+        "event_name": "FIH Pro League Men's Season 8 2026",
+        "src": "https://www.fancode.com/skillup-uploads/cms-media/FIH_PRO_league_Men_2026_FC-WEB.jpg",
+        "team_1": "Argentina",
+        "team_2": "France",
+        "status": "UPCOMING",
+        "startTime": "03:30:00 AM 10-12-2026"
+      },
+      {
+        "event_category": "Cricket",
+        "match_id": 4251184,
+        "title": "Nepal vs United Arab Emirates (ICC Cricket World Cup Qualifiers Playoff, 2026)",
+        "match_name": "Nepal vs United Arab Emirates",
+        "event_name": "ICC Cricket World Cup Qualifiers Playoff, 2026",
+        "src": "https://www.fancode.com/skillup-uploads/cms-media/4251184_53172_NEP_UAE_FC-Web.png",
+        "team_1": "Nepal",
+        "team_2": "United Arab Emirates",
+        "status": "UPCOMING",
+        "startTime": "08:45:00 AM 10-12-2026"
       }
     ]
   }
