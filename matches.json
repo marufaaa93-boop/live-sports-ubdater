@@ -1,9 +1,9 @@
 {
-  "last_updated": "2026-12-08 13:49:31 UTC",
+  "last_updated": "2026-12-08 14:52:09 UTC",
   "matches": {
     "name": "Fancode Live Matches Data in Json",
     "telegram": "https://t.me/+rQTz5VL8CRpjNTZl",
-    "last update time": "07:07:18 PM 08-12-2026",
+    "last update time": "08:18:43 PM 08-12-2026",
     "matches": [
       {
         "event_category": "Cricket",
@@ -28,18 +28,6 @@
         "team_2": "New Zealand",
         "status": "UPCOMING",
         "startTime": "07:50:00 AM 09-12-2026"
-      },
-      {
-        "event_category": "Cricket",
-        "match_id": 4251071,
-        "title": "Dubai Capitals vs Sharjah Warriorz (DP World ILT20 2026)",
-        "match_name": "Dubai Capitals vs Sharjah Warriorz",
-        "event_name": "DP World ILT20 2026",
-        "src": "https://www.fancode.com/skillup-uploads/cms-media/4251071_53162_DC_SW_FC-WEB.jpg",
-        "team_1": "Dubai Capitals",
-        "team_2": "Sharjah Warriorz",
-        "status": "UPCOMING",
-        "startTime": "08:00:00 PM 08-12-2026"
       },
       {
         "event_category": "Football",
@@ -330,6 +318,18 @@
         "startTime": "02:00:00 PM 09-12-2026"
       },
       {
+        "event_category": "Football",
+        "match_id": 4247645,
+        "title": "Rayo Vallecano vs Athletic Club (LALIGA 2026-27)",
+        "match_name": "Rayo Vallecano vs Athletic Club",
+        "event_name": "LALIGA 2026-27",
+        "src": "https://www.fancode.com/skillup-uploads/cms-media/4247645_53004_RVL_ATH_FC-Web_1795771423618.png",
+        "team_1": "Rayo Vallecano",
+        "team_2": "Athletic Club",
+        "status": "UPCOMING",
+        "startTime": "12:30:00 AM 10-12-2026"
+      },
+      {
         "event_category": "Badminton",
         "match_id": 4251335,
         "title": "Court 1: A Yamaguchi vs PV Sindhu vs China (HSBC BWF World Tour Finals China 2026)",
@@ -352,18 +352,6 @@
         "team_2": "China",
         "status": "UPCOMING",
         "startTime": "02:30:00 PM 09-12-2026"
-      },
-      {
-        "event_category": "Football",
-        "match_id": 4247645,
-        "title": "Rayo Vallecano vs Athletic Club (LALIGA 2026-27)",
-        "match_name": "Rayo Vallecano vs Athletic Club",
-        "event_name": "LALIGA 2026-27",
-        "src": "https://www.fancode.com/skillup-uploads/cms-media/4247645_53004_RVL_ATH_FC-Web_1795771423618.png",
-        "team_1": "Rayo Vallecano",
-        "team_2": "Athletic Club",
-        "status": "UPCOMING",
-        "startTime": "12:30:00 AM 10-12-2026"
       },
       {
         "event_category": "Football",
