@@ -1,9 +1,9 @@
 {
-  "last_updated": "2026-12-09 15:23:40 UTC",
+  "last_updated": "2026-12-09 17:02:37 UTC",
   "matches": {
     "name": "Fancode Live Matches Data in Json",
     "telegram": "https://t.me/+rQTz5VL8CRpjNTZl",
-    "last update time": "07:59:06 PM 09-12-2026",
+    "last update time": "10:13:43 PM 09-12-2026",
     "matches": [
       {
         "event_category": "Cricket",
@@ -16,66 +16,6 @@
         "team_2": "New Zealand",
         "status": "PAUSED",
         "startTime": "07:50:00 AM 09-12-2026"
-      },
-      {
-        "event_category": "Cricket",
-        "match_id": 4250925,
-        "title": "OCA Strikers Women vs Wadi Kabir Royals Women (Oman Women's D20, 2026)",
-        "match_name": "OCA Strikers Women vs Wadi Kabir Royals Women",
-        "event_name": "Oman Women's D20, 2026",
-        "src": "https://www.fancode.com/skillup-uploads/cms-media/IMG_7278.jpeg",
-        "team_1": "OCA Strikers Women",
-        "team_2": "Wadi Kabir Royals Women",
-        "status": "UPCOMING",
-        "startTime": "08:30:00 PM 09-12-2026"
-      },
-      {
-        "event_category": "Football",
-        "match_id": 4249033,
-        "title": "Al Khaldiya SC vs Kuwait SC (AFC Champions League Two 2026-27)",
-        "match_name": "Al Khaldiya SC vs Kuwait SC",
-        "event_name": "AFC Champions League Two 2026-27",
-        "src": "https://www.fancode.com/skillup-uploads/cms-media/4249033_53057_ALK_KSC_fc-web_1789025065877.jpg",
-        "team_1": "Al Khaldiya SC",
-        "team_2": "Kuwait SC",
-        "status": "UPCOMING",
-        "startTime": "09:30:00 PM 09-12-2026"
-      },
-      {
-        "event_category": "Football",
-        "match_id": 4249034,
-        "title": "Al Wahda vs PFC Nasaf (AFC Champions League Two 2026-27)",
-        "match_name": "Al Wahda vs PFC Nasaf",
-        "event_name": "AFC Champions League Two 2026-27",
-        "src": "https://www.fancode.com/skillup-uploads/cms-media/4249034_53057_ALW_NAS_fc-web_1789025066228.jpg",
-        "team_1": "Al Wahda",
-        "team_2": "PFC Nasaf",
-        "status": "UPCOMING",
-        "startTime": "09:30:00 PM 09-12-2026"
-      },
-      {
-        "event_category": "Football",
-        "match_id": 4249037,
-        "title": "Al-Nahda Club vs Al Faisaly (AFC Champions League Two 2026-27)",
-        "match_name": "Al-Nahda Club vs Al Faisaly",
-        "event_name": "AFC Champions League Two 2026-27",
-        "src": "https://www.fancode.com/skillup-uploads/cms-media/4249037_53057_ALN_ALF_fc-web_1789025065840.jpg",
-        "team_1": "Al-Nahda Club",
-        "team_2": "Al Faisaly",
-        "status": "UPCOMING",
-        "startTime": "09:30:00 PM 09-12-2026"
-      },
-      {
-        "event_category": "Football",
-        "match_id": 4249038,
-        "title": "Al Rayyan vs Al-Taawoun FC (AFC Champions League Two 2026-27)",
-        "match_name": "Al Rayyan vs Al-Taawoun FC",
-        "event_name": "AFC Champions League Two 2026-27",
-        "src": "https://www.fancode.com/skillup-uploads/cms-media/4249038_53057_RAY_ALTW_fc-web_1789025066362.jpg",
-        "team_1": "Al Rayyan",
-        "team_2": "Al-Taawoun FC",
-        "status": "UPCOMING",
-        "startTime": "09:30:00 PM 09-12-2026"
       },
       {
         "event_category": "Football",
@@ -174,6 +114,42 @@
         "startTime": "02:00:00 PM 10-12-2026"
       },
       {
+        "event_category": "Cricket",
+        "match_id": 4250655,
+        "title": "South Africa vs Bangladesh (Bangladesh tour of South Africa, 2026)",
+        "match_name": "South Africa vs Bangladesh",
+        "event_name": "Bangladesh tour of South Africa, 2026",
+        "src": "https://www.fancode.com/skillup-uploads/cms-media/Cricket_FC-Web123.png",
+        "team_1": "South Africa",
+        "team_2": "Bangladesh",
+        "status": "UPCOMING",
+        "startTime": "09:30:00 PM 10-12-2026"
+      },
+      {
+        "event_category": "Cricket",
+        "match_id": 4251095,
+        "title": "Royal Oman Stallions vs Muscat Thunderers (Oman D20 2026)",
+        "match_name": "Royal Oman Stallions vs Muscat Thunderers",
+        "event_name": "Oman D20 2026",
+        "src": "https://www.fancode.com/skillup-uploads/cms-media/4251095_53163_ROS_MUT_fc-web.jpg",
+        "team_1": "Royal Oman Stallions",
+        "team_2": "Muscat Thunderers",
+        "status": "UPCOMING",
+        "startTime": "04:00:00 PM 10-12-2026"
+      },
+      {
+        "event_category": "Cricket",
+        "match_id": 4251561,
+        "title": "UP Challengers vs Chennai Kings (Super T10 League 2026)",
+        "match_name": "UP Challengers vs Chennai Kings",
+        "event_name": "Super T10 League 2026",
+        "src": "https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png",
+        "team_1": "UP Challengers",
+        "team_2": "Chennai Kings",
+        "status": "UPCOMING",
+        "startTime": "05:00:00 PM 10-12-2026"
+      },
+      {
         "event_category": "Football",
         "match_id": 4250588,
         "title": "Castellón vs Eibar (LALIGA Hypermotion 2026-27)",
@@ -196,42 +172,6 @@
         "team_2": "RCD Mallorca",
         "status": "UPCOMING",
         "startTime": "01:30:00 AM 10-12-2026"
-      },
-      {
-        "event_category": "Cricket",
-        "match_id": 4251095,
-        "title": "Royal Oman Stallions vs Muscat Thunderers (Oman D20 2026)",
-        "match_name": "Royal Oman Stallions vs Muscat Thunderers",
-        "event_name": "Oman D20 2026",
-        "src": "https://www.fancode.com/skillup-uploads/cms-media/4251095_53163_ROS_MUT_fc-web.jpg",
-        "team_1": "Royal Oman Stallions",
-        "team_2": "Muscat Thunderers",
-        "status": "UPCOMING",
-        "startTime": "04:00:00 PM 10-12-2026"
-      },
-      {
-        "event_category": "Cricket",
-        "match_id": 4250655,
-        "title": "South Africa vs Bangladesh (Bangladesh tour of South Africa, 2026)",
-        "match_name": "South Africa vs Bangladesh",
-        "event_name": "Bangladesh tour of South Africa, 2026",
-        "src": "https://www.fancode.com/skillup-uploads/cms-media/Cricket_FC-Web123.png",
-        "team_1": "South Africa",
-        "team_2": "Bangladesh",
-        "status": "UPCOMING",
-        "startTime": "09:30:00 PM 10-12-2026"
-      },
-      {
-        "event_category": "Cricket",
-        "match_id": 4251561,
-        "title": "UP Challengers vs Chennai Kings (Super T10 League 2026)",
-        "match_name": "UP Challengers vs Chennai Kings",
-        "event_name": "Super T10 League 2026",
-        "src": "https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png",
-        "team_1": "UP Challengers",
-        "team_2": "Chennai Kings",
-        "status": "UPCOMING",
-        "startTime": "05:00:00 PM 10-12-2026"
       },
       {
         "event_category": "Cricket",
@@ -268,6 +208,18 @@
         "team_2": "IAS Invincibles",
         "status": "UPCOMING",
         "startTime": "08:30:00 PM 10-12-2026"
+      },
+      {
+        "event_category": "Cricket",
+        "match_id": 4251261,
+        "title": "West Indies Women vs Pakistan Women (Pakistan Women tour of West Indies, 2026)",
+        "match_name": "West Indies Women vs Pakistan Women",
+        "event_name": "Pakistan Women tour of West Indies, 2026",
+        "src": "https://www.fancode.com/skillup-uploads/cms-media/ahahah_1796392308621.png",
+        "team_1": "West Indies Women",
+        "team_2": "Pakistan Women",
+        "status": "UPCOMING",
+        "startTime": "04:00:00 AM 11-12-2026"
       },
       {
         "event_category": "Hockey",
@@ -342,18 +294,6 @@
         "startTime": "03:00:00 PM 10-12-2026"
       },
       {
-        "event_category": "Cricket",
-        "match_id": 4251261,
-        "title": "West Indies Women vs Pakistan Women (Pakistan Women tour of West Indies, 2026)",
-        "match_name": "West Indies Women vs Pakistan Women",
-        "event_name": "Pakistan Women tour of West Indies, 2026",
-        "src": "https://www.fancode.com/skillup-uploads/cms-media/ahahah_1796392308621.png",
-        "team_1": "West Indies Women",
-        "team_2": "Pakistan Women",
-        "status": "UPCOMING",
-        "startTime": "04:00:00 AM 11-12-2026"
-      },
-      {
         "event_category": "Football",
         "match_id": 4249807,
         "title": "Leicester City F.C. vs Sheffield Wednesday F.C. (League One 2026-27)",
@@ -378,6 +318,18 @@
         "startTime": "03:30:00 AM 11-12-2026"
       },
       {
+        "event_category": "Cricket",
+        "match_id": 4251563,
+        "title": "Mumbai Xtreme vs Chennai Kings (Super T10 League 2026)",
+        "match_name": "Mumbai Xtreme vs Chennai Kings",
+        "event_name": "Super T10 League 2026",
+        "src": "https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png",
+        "team_1": "Mumbai Xtreme",
+        "team_2": "Chennai Kings",
+        "status": "UPCOMING",
+        "startTime": "11:00:00 AM 11-12-2026"
+      },
+      {
         "event_category": "Hockey",
         "match_id": 4251422,
         "title": "Argentina Women vs Great Britain Women (FIH Pro League Women's Season 8 2026)",
@@ -388,6 +340,30 @@
         "team_2": "Great Britain Women",
         "status": "UPCOMING",
         "startTime": "06:00:00 AM 11-12-2026"
+      },
+      {
+        "event_category": "Badminton",
+        "match_id": 4251341,
+        "title": "Court 1 vs China (HSBC BWF World Tour Finals China 2026)",
+        "match_name": "Court 1",
+        "event_name": "HSBC BWF World Tour Finals China 2026",
+        "src": "https://www.fancode.com/skillup-uploads/cms-media/HSBC-BWF-Web.png",
+        "team_1": "Court 1",
+        "team_2": "China",
+        "status": "UPCOMING",
+        "startTime": "07:00:00 AM 11-12-2026"
+      },
+      {
+        "event_category": "Badminton",
+        "match_id": 4251342,
+        "title": "Court 2 vs China (HSBC BWF World Tour Finals China 2026)",
+        "match_name": "Court 2",
+        "event_name": "HSBC BWF World Tour Finals China 2026",
+        "src": "https://www.fancode.com/skillup-uploads/cms-media/HSBC-BWF-Web.png",
+        "team_1": "Court 2",
+        "team_2": "China",
+        "status": "UPCOMING",
+        "startTime": "07:00:00 AM 11-12-2026"
       }
     ]
   }
