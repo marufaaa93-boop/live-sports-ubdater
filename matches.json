@@ -1,9 +1,9 @@
 {
-  "last_updated": "2026-12-09 19:33:26 UTC",
+  "last_updated": "2026-12-09 20:48:54 UTC",
   "matches": {
     "name": "Fancode Live Matches Data in Json",
     "telegram": "https://t.me/+rQTz5VL8CRpjNTZl",
-    "last update time": "12:58:59 AM 10-12-2026",
+    "last update time": "02:11:09 AM 10-12-2026",
     "matches": [
       {
         "event_category": "Cricket",
@@ -18,18 +18,6 @@
         "startTime": "07:50:00 AM 09-12-2026"
       },
       {
-        "event_category": "Football",
-        "match_id": 4250025,
-        "title": "Southampton F.C. vs Burnley (EFL Championship 2026-27)",
-        "match_name": "Southampton F.C. vs Burnley",
-        "event_name": "EFL Championship 2026-27",
-        "src": "https://www.fancode.com/skillup-uploads/cms-media/4250025_52993_SOU_BUR_fc-web.jpg",
-        "team_1": "Southampton F.C.",
-        "team_2": "Burnley",
-        "status": "UPCOMING",
-        "startTime": "01:30:00 AM 10-12-2026"
-      },
-      {
         "event_category": "Cricket",
         "match_id": 4250655,
         "title": "South Africa vs Bangladesh (Bangladesh tour of South Africa, 2026)",
@@ -40,30 +28,6 @@
         "team_2": "Bangladesh",
         "status": "UPCOMING",
         "startTime": "09:30:00 PM 10-12-2026"
-      },
-      {
-        "event_category": "Football",
-        "match_id": 4250588,
-        "title": "Castellón vs Eibar (LALIGA Hypermotion 2026-27)",
-        "match_name": "Castellón vs Eibar",
-        "event_name": "LALIGA Hypermotion 2026-27",
-        "src": "https://images.fancode.com/aig/match/v1795678540542/4250588_CASACARDS_APP.png",
-        "team_1": "Castellón",
-        "team_2": "Eibar",
-        "status": "UPCOMING",
-        "startTime": "01:30:00 AM 10-12-2026"
-      },
-      {
-        "event_category": "Football",
-        "match_id": 4250590,
-        "title": "FC Andorra vs RCD Mallorca (LALIGA Hypermotion 2026-27)",
-        "match_name": "FC Andorra vs RCD Mallorca",
-        "event_name": "LALIGA Hypermotion 2026-27",
-        "src": "https://images.fancode.com/aig/match/v1795678540521/4250590_CASACARDS_APP.png",
-        "team_1": "FC Andorra",
-        "team_2": "RCD Mallorca",
-        "status": "UPCOMING",
-        "startTime": "01:30:00 AM 10-12-2026"
       },
       {
         "event_category": "Cricket",
@@ -138,18 +102,6 @@
         "startTime": "04:00:00 PM 10-12-2026"
       },
       {
-        "event_category": "Hockey",
-        "match_id": 4251351,
-        "title": "Argentina vs France (FIH Pro League Men's Season 8 2026)",
-        "match_name": "Argentina vs France",
-        "event_name": "FIH Pro League Men's Season 8 2026",
-        "src": "https://www.fancode.com/skillup-uploads/cms-media/FIH_PRO_league_Men_2026_FC-WEB.jpg",
-        "team_1": "Argentina",
-        "team_2": "France",
-        "status": "UPCOMING",
-        "startTime": "03:30:00 AM 10-12-2026"
-      },
-      {
         "event_category": "Cricket",
         "match_id": 4251561,
         "title": "UP Challengers vs Chennai Kings (Super T10 League 2026)",
@@ -160,6 +112,18 @@
         "team_2": "Chennai Kings",
         "status": "UPCOMING",
         "startTime": "05:00:00 PM 10-12-2026"
+      },
+      {
+        "event_category": "Hockey",
+        "match_id": 4251351,
+        "title": "Argentina vs France (FIH Pro League Men's Season 8 2026)",
+        "match_name": "Argentina vs France",
+        "event_name": "FIH Pro League Men's Season 8 2026",
+        "src": "https://www.fancode.com/skillup-uploads/cms-media/FIH_PRO_league_Men_2026_FC-WEB.jpg",
+        "team_1": "Argentina",
+        "team_2": "France",
+        "status": "UPCOMING",
+        "startTime": "03:30:00 AM 10-12-2026"
       },
       {
         "event_category": "Cricket",
@@ -210,6 +174,30 @@
         "startTime": "04:00:00 AM 11-12-2026"
       },
       {
+        "event_category": "Football",
+        "match_id": 4249807,
+        "title": "Leicester City F.C. vs Sheffield Wednesday F.C. (League One 2026-27)",
+        "match_name": "Leicester City F.C. vs Sheffield Wednesday F.C.",
+        "event_name": "League One 2026-27",
+        "src": "https://images.fancode.com/aig/match/v1795506753039/4249807_CASACARDS_APP.png",
+        "team_1": "Leicester City F.C.",
+        "team_2": "Sheffield Wednesday F.C.",
+        "status": "UPCOMING",
+        "startTime": "01:30:00 AM 11-12-2026"
+      },
+      {
+        "event_category": "Hockey",
+        "match_id": 4251352,
+        "title": "Argentina vs Great Britain (FIH Pro League Men's Season 8 2026)",
+        "match_name": "Argentina vs Great Britain",
+        "event_name": "FIH Pro League Men's Season 8 2026",
+        "src": "https://www.fancode.com/skillup-uploads/cms-media/FIH_PRO_league_Men_2026_FC-WEB.jpg",
+        "team_1": "Argentina",
+        "team_2": "Great Britain",
+        "status": "UPCOMING",
+        "startTime": "03:30:00 AM 11-12-2026"
+      },
+      {
         "event_category": "Hockey",
         "match_id": 4251421,
         "title": "Argentina Women vs China Women (FIH Pro League Women's Season 8 2026)",
@@ -246,18 +234,6 @@
         "startTime": "07:00:00 AM 10-12-2026"
       },
       {
-        "event_category": "Football",
-        "match_id": 4249807,
-        "title": "Leicester City F.C. vs Sheffield Wednesday F.C. (League One 2026-27)",
-        "match_name": "Leicester City F.C. vs Sheffield Wednesday F.C.",
-        "event_name": "League One 2026-27",
-        "src": "https://images.fancode.com/aig/match/v1795506753039/4249807_CASACARDS_APP.png",
-        "team_1": "Leicester City F.C.",
-        "team_2": "Sheffield Wednesday F.C.",
-        "status": "UPCOMING",
-        "startTime": "01:30:00 AM 11-12-2026"
-      },
-      {
         "event_category": "Badminton",
         "match_id": 4251339,
         "title": "Court 1 vs China (HSBC BWF World Tour Finals China 2026)",
@@ -292,18 +268,6 @@
         "team_2": "Reggio Calabria, Italy",
         "status": "UPCOMING",
         "startTime": "03:00:00 PM 10-12-2026"
-      },
-      {
-        "event_category": "Hockey",
-        "match_id": 4251352,
-        "title": "Argentina vs Great Britain (FIH Pro League Men's Season 8 2026)",
-        "match_name": "Argentina vs Great Britain",
-        "event_name": "FIH Pro League Men's Season 8 2026",
-        "src": "https://www.fancode.com/skillup-uploads/cms-media/FIH_PRO_league_Men_2026_FC-WEB.jpg",
-        "team_1": "Argentina",
-        "team_2": "Great Britain",
-        "status": "UPCOMING",
-        "startTime": "03:30:00 AM 11-12-2026"
       },
       {
         "event_category": "Cricket",
