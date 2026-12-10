@@ -1,22 +1,10 @@
 {
-  "last_updated": "2026-12-10 21:43:43 UTC",
+  "last_updated": "2026-12-10 22:56:57 UTC",
   "matches": {
     "name": "Fancode Live Matches Data in Json",
     "telegram": "https://t.me/+rQTz5VL8CRpjNTZl",
-    "last update time": "03:04:40 AM 11-12-2026",
+    "last update time": "04:16:28 AM 11-12-2026",
     "matches": [
-      {
-        "event_category": "Cricket",
-        "match_id": 4251261,
-        "title": "West Indies Women vs Pakistan Women (Pakistan Women tour of West Indies, 2026)",
-        "match_name": "West Indies Women vs Pakistan Women",
-        "event_name": "Pakistan Women tour of West Indies, 2026",
-        "src": "https://www.fancode.com/skillup-uploads/cms-media/ahahah_1796392308621.png",
-        "team_1": "West Indies Women",
-        "team_2": "Pakistan Women",
-        "status": "UPCOMING",
-        "startTime": "04:00:00 AM 11-12-2026"
-      },
       {
         "event_category": "Cricket",
         "match_id": 4250959,
@@ -28,18 +16,6 @@
         "team_2": "New Zealand",
         "status": "PAUSED",
         "startTime": "07:50:00 AM 09-12-2026"
-      },
-      {
-        "event_category": "Hockey",
-        "match_id": 4251352,
-        "title": "Argentina vs Great Britain (FIH Pro League Men's Season 8 2026)",
-        "match_name": "Argentina vs Great Britain",
-        "event_name": "FIH Pro League Men's Season 8 2026",
-        "src": "https://www.fancode.com/skillup-uploads/cms-media/FIH_PRO_league_Men_2026_FC-WEB.jpg",
-        "team_1": "Argentina",
-        "team_2": "Great Britain",
-        "status": "UPCOMING",
-        "startTime": "03:30:00 AM 11-12-2026"
       },
       {
         "event_category": "Cricket",
@@ -366,18 +342,6 @@
         "startTime": "11:30:00 AM 12-12-2026"
       },
       {
-        "event_category": "Hockey",
-        "match_id": 4251423,
-        "title": "Great Britain Women vs China Women (FIH Pro League Women's Season 8 2026)",
-        "match_name": "Great Britain Women vs China Women",
-        "event_name": "FIH Pro League Women's Season 8 2026",
-        "src": "https://www.fancode.com/skillup-uploads/cms-media/4251423_53183_GBR-W_CHN-W_FC-WEB.jpg",
-        "team_1": "Great Britain Women",
-        "team_2": "China Women",
-        "status": "UPCOMING",
-        "startTime": "06:00:00 AM 12-12-2026"
-      },
-      {
         "event_category": "Cricket",
         "match_id": 4251267,
         "title": "Melbourne Renegades vs Perth Scorchers (Big Bash League, 2026/27)",
@@ -390,16 +354,16 @@
         "startTime": "02:40:00 PM 12-12-2026"
       },
       {
-        "event_category": "Golf",
-        "match_id": 4250891,
-        "title": "Day 1 - Featured Groups vs Naples, Florida (Grant Thornton Invitational 2026)",
-        "match_name": "Day 1 - Featured Groups",
-        "event_name": "Grant Thornton Invitational 2026",
-        "src": "https://www.fancode.com/skillup-uploads/cms-media/Grant-Thornton-Invitational_2026_1080_x_810.jpg",
-        "team_1": "Day 1 - Featured Groups",
-        "team_2": "Naples, Florida",
+        "event_category": "Hockey",
+        "match_id": 4251423,
+        "title": "Great Britain Women vs China Women (FIH Pro League Women's Season 8 2026)",
+        "match_name": "Great Britain Women vs China Women",
+        "event_name": "FIH Pro League Women's Season 8 2026",
+        "src": "https://www.fancode.com/skillup-uploads/cms-media/4251423_53183_GBR-W_CHN-W_FC-WEB.jpg",
+        "team_1": "Great Britain Women",
+        "team_2": "China Women",
         "status": "UPCOMING",
-        "startTime": "07:30:00 PM 11-12-2026"
+        "startTime": "06:00:00 AM 12-12-2026"
       },
       {
         "event_category": "Badminton",
@@ -415,15 +379,15 @@
       },
       {
         "event_category": "Golf",
-        "match_id": 4250890,
-        "title": "Day 1 - World Feed vs Naples, Florida (Grant Thornton Invitational 2026)",
-        "match_name": "Day 1 - World Feed",
+        "match_id": 4250891,
+        "title": "Day 1 - Featured Groups vs Naples, Florida (Grant Thornton Invitational 2026)",
+        "match_name": "Day 1 - Featured Groups",
         "event_name": "Grant Thornton Invitational 2026",
         "src": "https://www.fancode.com/skillup-uploads/cms-media/Grant-Thornton-Invitational_2026_1080_x_810.jpg",
-        "team_1": "Day 1 - World Feed",
+        "team_1": "Day 1 - Featured Groups",
         "team_2": "Naples, Florida",
         "status": "UPCOMING",
-        "startTime": "11:30:00 PM 11-12-2026"
+        "startTime": "07:30:00 PM 11-12-2026"
       },
       {
         "event_category": "Cricket",
@@ -436,6 +400,42 @@
         "team_2": "UP Challengers",
         "status": "UPCOMING",
         "startTime": "02:00:00 PM 12-12-2026"
+      },
+      {
+        "event_category": "Golf",
+        "match_id": 4250890,
+        "title": "Day 1 - World Feed vs Naples, Florida (Grant Thornton Invitational 2026)",
+        "match_name": "Day 1 - World Feed",
+        "event_name": "Grant Thornton Invitational 2026",
+        "src": "https://www.fancode.com/skillup-uploads/cms-media/Grant-Thornton-Invitational_2026_1080_x_810.jpg",
+        "team_1": "Day 1 - World Feed",
+        "team_2": "Naples, Florida",
+        "status": "UPCOMING",
+        "startTime": "11:30:00 PM 11-12-2026"
+      },
+      {
+        "event_category": "Football",
+        "match_id": 4249870,
+        "title": "Auckland vs Sydney FC (A-League 2026-27)",
+        "match_name": "Auckland vs Sydney FC",
+        "event_name": "A-League 2026-27",
+        "src": "https://www.fancode.com/skillup-uploads/cms-media/4249870_53101_AFC_SYD_fc-Web_1792223292653.jpg",
+        "team_1": "Auckland",
+        "team_2": "Sydney FC",
+        "status": "UPCOMING",
+        "startTime": "09:30:00 AM 12-12-2026"
+      },
+      {
+        "event_category": "Cricket",
+        "match_id": 4250656,
+        "title": "South Africa vs Bangladesh (Bangladesh tour of South Africa, 2026)",
+        "match_name": "South Africa vs Bangladesh",
+        "event_name": "Bangladesh tour of South Africa, 2026",
+        "src": "https://www.fancode.com/skillup-uploads/cms-media/Cricket_FC-Web123.png",
+        "team_1": "South Africa",
+        "team_2": "Bangladesh",
+        "status": "UPCOMING",
+        "startTime": "06:00:00 PM 12-12-2026"
       }
     ]
   }
