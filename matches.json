@@ -1,9 +1,9 @@
 {
-  "last_updated": "2026-12-10 16:05:19 UTC",
+  "last_updated": "2026-12-10 17:43:04 UTC",
   "matches": {
     "name": "Fancode Live Matches Data in Json",
     "telegram": "https://t.me/+rQTz5VL8CRpjNTZl",
-    "last update time": "09:24:19 PM 10-12-2026",
+    "last update time": "10:57:32 PM 10-12-2026",
     "matches": [
       {
         "event_category": "Cricket",
@@ -42,18 +42,6 @@
         "startTime": "11:00:00 AM 11-12-2026"
       },
       {
-        "event_category": "Hockey",
-        "match_id": 4251352,
-        "title": "Argentina vs Great Britain (FIH Pro League Men's Season 8 2026)",
-        "match_name": "Argentina vs Great Britain",
-        "event_name": "FIH Pro League Men's Season 8 2026",
-        "src": "https://www.fancode.com/skillup-uploads/cms-media/FIH_PRO_league_Men_2026_FC-WEB.jpg",
-        "team_1": "Argentina",
-        "team_2": "Great Britain",
-        "status": "UPCOMING",
-        "startTime": "03:30:00 AM 11-12-2026"
-      },
-      {
         "event_category": "Cricket",
         "match_id": 4251564,
         "title": "Bengaluru Thunders vs Bihar Yoddhas (Super T10 League 2026)",
@@ -66,16 +54,16 @@
         "startTime": "02:00:00 PM 11-12-2026"
       },
       {
-        "event_category": "Football",
-        "match_id": 4249807,
-        "title": "Leicester City F.C. vs Sheffield Wednesday F.C. (League One 2026-27)",
-        "match_name": "Leicester City F.C. vs Sheffield Wednesday F.C.",
-        "event_name": "League One 2026-27",
-        "src": "https://images.fancode.com/aig/match/v1795506753039/4249807_CASACARDS_APP.png",
-        "team_1": "Leicester City F.C.",
-        "team_2": "Sheffield Wednesday F.C.",
+        "event_category": "Hockey",
+        "match_id": 4251352,
+        "title": "Argentina vs Great Britain (FIH Pro League Men's Season 8 2026)",
+        "match_name": "Argentina vs Great Britain",
+        "event_name": "FIH Pro League Men's Season 8 2026",
+        "src": "https://www.fancode.com/skillup-uploads/cms-media/FIH_PRO_league_Men_2026_FC-WEB.jpg",
+        "team_1": "Argentina",
+        "team_2": "Great Britain",
         "status": "UPCOMING",
-        "startTime": "01:30:00 AM 11-12-2026"
+        "startTime": "03:30:00 AM 11-12-2026"
       },
       {
         "event_category": "Cricket",
@@ -100,6 +88,18 @@
         "team_2": "Al-Fateh SC",
         "status": "UPCOMING",
         "startTime": "05:10:00 PM 11-12-2026"
+      },
+      {
+        "event_category": "Football",
+        "match_id": 4249807,
+        "title": "Leicester City F.C. vs Sheffield Wednesday F.C. (League One 2026-27)",
+        "match_name": "Leicester City F.C. vs Sheffield Wednesday F.C.",
+        "event_name": "League One 2026-27",
+        "src": "https://images.fancode.com/aig/match/v1795506753039/4249807_CASACARDS_APP.png",
+        "team_1": "Leicester City F.C.",
+        "team_2": "Sheffield Wednesday F.C.",
+        "status": "UPCOMING",
+        "startTime": "01:30:00 AM 11-12-2026"
       },
       {
         "event_category": "Cricket",
@@ -160,6 +160,30 @@
         "team_2": "Al-Ahli Saudi FC",
         "status": "UPCOMING",
         "startTime": "11:00:00 PM 11-12-2026"
+      },
+      {
+        "event_category": "Football",
+        "match_id": 4247723,
+        "title": "Elche CF vs Sevilla FC (LALIGA 2026-27)",
+        "match_name": "Elche CF vs Sevilla FC",
+        "event_name": "LALIGA 2026-27",
+        "src": "https://www.fancode.com/skillup-uploads/cms-media/4247723_53004_ELC_SEV_FC-Web.png",
+        "team_1": "Elche CF",
+        "team_2": "Sevilla FC",
+        "status": "UPCOMING",
+        "startTime": "01:30:00 AM 12-12-2026"
+      },
+      {
+        "event_category": "Football",
+        "match_id": 4250026,
+        "title": "Bolton Wanderers vs Wrexham A.F.C. (EFL Championship 2026-27)",
+        "match_name": "Bolton Wanderers vs Wrexham A.F.C.",
+        "event_name": "EFL Championship 2026-27",
+        "src": "https://www.fancode.com/skillup-uploads/cms-media/4250026_52993_BOL_WRX_fc-web.jpg",
+        "team_1": "Bolton Wanderers",
+        "team_2": "Wrexham A.F.C.",
+        "status": "UPCOMING",
+        "startTime": "01:30:00 AM 12-12-2026"
       },
       {
         "event_category": "Hockey",
@@ -235,27 +259,27 @@
       },
       {
         "event_category": "Football",
-        "match_id": 4247723,
-        "title": "Elche CF vs Sevilla FC (LALIGA 2026-27)",
-        "match_name": "Elche CF vs Sevilla FC",
-        "event_name": "LALIGA 2026-27",
-        "src": "https://www.fancode.com/skillup-uploads/cms-media/4247723_53004_ELC_SEV_FC-Web.png",
-        "team_1": "Elche CF",
-        "team_2": "Sevilla FC",
+        "match_id": 4250776,
+        "title": "Everton Women vs Arsenal Women (Barclays Women's Super League 2026-27)",
+        "match_name": "Everton Women vs Arsenal Women",
+        "event_name": "Barclays Women's Super League 2026-27",
+        "src": "https://www.fancode.com/skillup-uploads/cms-media/4250776_53038_EVE-W_ARS-W_fc-web.jpg",
+        "team_1": "Everton Women",
+        "team_2": "Arsenal Women",
         "status": "UPCOMING",
-        "startTime": "01:30:00 AM 12-12-2026"
+        "startTime": "12:30:00 AM 12-12-2026"
       },
       {
         "event_category": "Football",
-        "match_id": 4250026,
-        "title": "Bolton Wanderers vs Wrexham A.F.C. (EFL Championship 2026-27)",
-        "match_name": "Bolton Wanderers vs Wrexham A.F.C.",
-        "event_name": "EFL Championship 2026-27",
-        "src": "https://www.fancode.com/skillup-uploads/cms-media/4250026_52993_BOL_WRX_fc-web.jpg",
-        "team_1": "Bolton Wanderers",
-        "team_2": "Wrexham A.F.C.",
+        "match_id": 4250777,
+        "title": "Tottenham Hotspur Women vs Charlton Athletic F.C Women (Barclays Women's Super League 2026-27)",
+        "match_name": "Tottenham Hotspur Women vs Charlton Athletic F.C Women",
+        "event_name": "Barclays Women's Super League 2026-27",
+        "src": "https://www.fancode.com/skillup-uploads/cms-media/4250777_53038_TOT-W_CHL-W_fc-web.jpg",
+        "team_1": "Tottenham Hotspur Women",
+        "team_2": "Charlton Athletic F.C Women",
         "status": "UPCOMING",
-        "startTime": "01:30:00 AM 12-12-2026"
+        "startTime": "12:30:00 AM 12-12-2026"
       },
       {
         "event_category": "Tennis",
@@ -282,30 +306,6 @@
         "startTime": "04:15:00 PM 11-12-2026"
       },
       {
-        "event_category": "Football",
-        "match_id": 4250776,
-        "title": "Everton Women vs Arsenal Women (Barclays Women's Super League 2026-27)",
-        "match_name": "Everton Women vs Arsenal Women",
-        "event_name": "Barclays Women's Super League 2026-27",
-        "src": "https://www.fancode.com/skillup-uploads/cms-media/4250776_53038_EVE-W_ARS-W_fc-web.jpg",
-        "team_1": "Everton Women",
-        "team_2": "Arsenal Women",
-        "status": "UPCOMING",
-        "startTime": "12:30:00 AM 12-12-2026"
-      },
-      {
-        "event_category": "Football",
-        "match_id": 4250777,
-        "title": "Tottenham Hotspur Women vs Charlton Athletic F.C Women (Barclays Women's Super League 2026-27)",
-        "match_name": "Tottenham Hotspur Women vs Charlton Athletic F.C Women",
-        "event_name": "Barclays Women's Super League 2026-27",
-        "src": "https://www.fancode.com/skillup-uploads/cms-media/4250777_53038_TOT-W_CHL-W_fc-web.jpg",
-        "team_1": "Tottenham Hotspur Women",
-        "team_2": "Charlton Athletic F.C Women",
-        "status": "UPCOMING",
-        "startTime": "12:30:00 AM 12-12-2026"
-      },
-      {
         "event_category": "Hockey",
         "match_id": 4251353,
         "title": "Great Britain vs France (FIH Pro League Men's Season 8 2026)",
@@ -328,18 +328,6 @@
         "team_2": "Albacete",
         "status": "UPCOMING",
         "startTime": "01:00:00 AM 12-12-2026"
-      },
-      {
-        "event_category": "Golf",
-        "match_id": 4250891,
-        "title": "Day 1 - Featured Groups vs Naples, Florida (Grant Thornton Invitational 2026)",
-        "match_name": "Day 1 - Featured Groups",
-        "event_name": "Grant Thornton Invitational 2026",
-        "src": "https://www.fancode.com/skillup-uploads/cms-media/Grant-Thornton-Invitational_2026_1080_x_810.jpg",
-        "team_1": "Day 1 - Featured Groups",
-        "team_2": "Naples, Florida",
-        "status": "UPCOMING",
-        "startTime": "07:30:00 PM 11-12-2026"
       },
       {
         "event_category": "Cricket",
@@ -367,6 +355,30 @@
       },
       {
         "event_category": "Golf",
+        "match_id": 4250891,
+        "title": "Day 1 - Featured Groups vs Naples, Florida (Grant Thornton Invitational 2026)",
+        "match_name": "Day 1 - Featured Groups",
+        "event_name": "Grant Thornton Invitational 2026",
+        "src": "https://www.fancode.com/skillup-uploads/cms-media/Grant-Thornton-Invitational_2026_1080_x_810.jpg",
+        "team_1": "Day 1 - Featured Groups",
+        "team_2": "Naples, Florida",
+        "status": "UPCOMING",
+        "startTime": "07:30:00 PM 11-12-2026"
+      },
+      {
+        "event_category": "Cricket",
+        "match_id": 4251567,
+        "title": "Chennai Kings vs Delhi Legends (Super T10 League 2026)",
+        "match_name": "Chennai Kings vs Delhi Legends",
+        "event_name": "Super T10 League 2026",
+        "src": "https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png",
+        "team_1": "Chennai Kings",
+        "team_2": "Delhi Legends",
+        "status": "UPCOMING",
+        "startTime": "11:00:00 AM 12-12-2026"
+      },
+      {
+        "event_category": "Golf",
         "match_id": 4250890,
         "title": "Day 1 - World Feed vs Naples, Florida (Grant Thornton Invitational 2026)",
         "match_name": "Day 1 - World Feed",
@@ -391,15 +403,15 @@
       },
       {
         "event_category": "Cricket",
-        "match_id": 4251567,
-        "title": "Chennai Kings vs Delhi Legends (Super T10 League 2026)",
-        "match_name": "Chennai Kings vs Delhi Legends",
-        "event_name": "Super T10 League 2026",
-        "src": "https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png",
-        "team_1": "Chennai Kings",
-        "team_2": "Delhi Legends",
+        "match_id": 4251097,
+        "title": "Muscat Thunderers vs Majees Titans (Oman D20 2026)",
+        "match_name": "Muscat Thunderers vs Majees Titans",
+        "event_name": "Oman D20 2026",
+        "src": "https://www.fancode.com/skillup-uploads/cms-media/4251097_53163_MUT_MAT_fc-web.jpg",
+        "team_1": "Muscat Thunderers",
+        "team_2": "Majees Titans",
         "status": "UPCOMING",
-        "startTime": "11:00:00 AM 12-12-2026"
+        "startTime": "11:30:00 AM 12-12-2026"
       }
     ]
   }
