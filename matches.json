@@ -1,22 +1,10 @@
 {
-  "last_updated": "2026-12-10 01:06:50 UTC",
+  "last_updated": "2026-12-10 02:59:55 UTC",
   "matches": {
     "name": "Fancode Live Matches Data in Json",
     "telegram": "https://t.me/+rQTz5VL8CRpjNTZl",
-    "last update time": "06:27:12 AM 10-12-2026",
+    "last update time": "08:19:55 AM 10-12-2026",
     "matches": [
-      {
-        "event_category": "Cricket",
-        "match_id": 4250959,
-        "title": "Australia vs New Zealand (New Zealand tour of Australia, 2026/27)",
-        "match_name": "Australia vs New Zealand",
-        "event_name": "New Zealand tour of Australia, 2026/27",
-        "src": "https://www.fancode.com/skillup-uploads/cms-media/Australia-vs-New-Zealand-Test-Series-Web-psd.png",
-        "team_1": "Australia",
-        "team_2": "New Zealand",
-        "status": "PAUSED",
-        "startTime": "07:50:00 AM 09-12-2026"
-      },
       {
         "event_category": "Cricket",
         "match_id": 4250655,
@@ -55,6 +43,18 @@
       },
       {
         "event_category": "Cricket",
+        "match_id": 4251261,
+        "title": "West Indies Women vs Pakistan Women (Pakistan Women tour of West Indies, 2026)",
+        "match_name": "West Indies Women vs Pakistan Women",
+        "event_name": "Pakistan Women tour of West Indies, 2026",
+        "src": "https://www.fancode.com/skillup-uploads/cms-media/ahahah_1796392308621.png",
+        "team_1": "West Indies Women",
+        "team_2": "Pakistan Women",
+        "status": "UPCOMING",
+        "startTime": "04:00:00 AM 11-12-2026"
+      },
+      {
+        "event_category": "Cricket",
         "match_id": 4251559,
         "title": "Mumbai Xtreme vs UP Challengers (Super T10 League 2026)",
         "match_name": "Mumbai Xtreme vs UP Challengers",
@@ -76,18 +76,6 @@
         "team_2": "Mustafa Fragrance House Strikers",
         "status": "UPCOMING",
         "startTime": "11:30:00 AM 10-12-2026"
-      },
-      {
-        "event_category": "Cricket",
-        "match_id": 4251261,
-        "title": "West Indies Women vs Pakistan Women (Pakistan Women tour of West Indies, 2026)",
-        "match_name": "West Indies Women vs Pakistan Women",
-        "event_name": "Pakistan Women tour of West Indies, 2026",
-        "src": "https://www.fancode.com/skillup-uploads/cms-media/ahahah_1796392308621.png",
-        "team_1": "West Indies Women",
-        "team_2": "Pakistan Women",
-        "status": "UPCOMING",
-        "startTime": "04:00:00 AM 11-12-2026"
       },
       {
         "event_category": "Cricket",
@@ -162,30 +150,6 @@
         "startTime": "08:30:00 PM 10-12-2026"
       },
       {
-        "event_category": "Badminton",
-        "match_id": 4251337,
-        "title": "Court 1 vs China (HSBC BWF World Tour Finals China 2026)",
-        "match_name": "Court 1",
-        "event_name": "HSBC BWF World Tour Finals China 2026",
-        "src": "https://www.fancode.com/skillup-uploads/cms-media/HSBC-BWF-Web.png",
-        "team_1": "Court 1",
-        "team_2": "China",
-        "status": "UPCOMING",
-        "startTime": "07:00:00 AM 10-12-2026"
-      },
-      {
-        "event_category": "Badminton",
-        "match_id": 4251338,
-        "title": "Court 2 vs China (HSBC BWF World Tour Finals China 2026)",
-        "match_name": "Court 2",
-        "event_name": "HSBC BWF World Tour Finals China 2026",
-        "src": "https://www.fancode.com/skillup-uploads/cms-media/HSBC-BWF-Web.png",
-        "team_1": "Court 2",
-        "team_2": "China",
-        "status": "UPCOMING",
-        "startTime": "07:00:00 AM 10-12-2026"
-      },
-      {
         "event_category": "Hockey",
         "match_id": 4251352,
         "title": "Argentina vs Great Britain (FIH Pro League Men's Season 8 2026)",
@@ -208,6 +172,18 @@
         "team_2": "Sheffield Wednesday F.C.",
         "status": "UPCOMING",
         "startTime": "01:30:00 AM 11-12-2026"
+      },
+      {
+        "event_category": "Cricket",
+        "match_id": 4251563,
+        "title": "Mumbai Xtreme vs Chennai Kings (Super T10 League 2026)",
+        "match_name": "Mumbai Xtreme vs Chennai Kings",
+        "event_name": "Super T10 League 2026",
+        "src": "https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png",
+        "team_1": "Mumbai Xtreme",
+        "team_2": "Chennai Kings",
+        "status": "UPCOMING",
+        "startTime": "11:00:00 AM 11-12-2026"
       },
       {
         "event_category": "Badminton",
@@ -247,15 +223,15 @@
       },
       {
         "event_category": "Cricket",
-        "match_id": 4251563,
-        "title": "Mumbai Xtreme vs Chennai Kings (Super T10 League 2026)",
-        "match_name": "Mumbai Xtreme vs Chennai Kings",
+        "match_id": 4251564,
+        "title": "Bengaluru Thunders vs Bihar Yoddhas (Super T10 League 2026)",
+        "match_name": "Bengaluru Thunders vs Bihar Yoddhas",
         "event_name": "Super T10 League 2026",
         "src": "https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png",
-        "team_1": "Mumbai Xtreme",
-        "team_2": "Chennai Kings",
+        "team_1": "Bengaluru Thunders",
+        "team_2": "Bihar Yoddhas",
         "status": "UPCOMING",
-        "startTime": "11:00:00 AM 11-12-2026"
+        "startTime": "02:00:00 PM 11-12-2026"
       },
       {
         "event_category": "Hockey",
@@ -292,18 +268,6 @@
         "team_2": "China",
         "status": "UPCOMING",
         "startTime": "07:00:00 AM 11-12-2026"
-      },
-      {
-        "event_category": "Cricket",
-        "match_id": 4251564,
-        "title": "Bengaluru Thunders vs Bihar Yoddhas (Super T10 League 2026)",
-        "match_name": "Bengaluru Thunders vs Bihar Yoddhas",
-        "event_name": "Super T10 League 2026",
-        "src": "https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png",
-        "team_1": "Bengaluru Thunders",
-        "team_2": "Bihar Yoddhas",
-        "status": "UPCOMING",
-        "startTime": "02:00:00 PM 11-12-2026"
       },
       {
         "event_category": "Cricket",
@@ -366,18 +330,6 @@
         "startTime": "02:30:00 PM 11-12-2026"
       },
       {
-        "event_category": "Tennis",
-        "match_id": 4251158,
-        "title": "ATP Next Gen Finals 2026 vs Reggio Calabria, Italy (ATP Next Gen Finals 2026)",
-        "match_name": "ATP Next Gen Finals 2026",
-        "event_name": "ATP Next Gen Finals 2026",
-        "src": "https://www.fancode.com/skillup-uploads/cms-media/ATP-Next-Gen-Finals_fc-web.jpg",
-        "team_1": "ATP Next Gen Finals 2026",
-        "team_2": "Reggio Calabria, Italy",
-        "status": "UPCOMING",
-        "startTime": "03:00:00 PM 11-12-2026"
-      },
-      {
         "event_category": "Cricket",
         "match_id": 4251074,
         "title": "Sharjah Warriorz vs MI Emirates (DP World ILT20 2026)",
@@ -400,6 +352,18 @@
         "team_2": "Bihar Yoddhas",
         "status": "UPCOMING",
         "startTime": "08:00:00 PM 11-12-2026"
+      },
+      {
+        "event_category": "Tennis",
+        "match_id": 4251158,
+        "title": "ATP Next Gen Finals 2026 vs Reggio Calabria, Italy (ATP Next Gen Finals 2026)",
+        "match_name": "ATP Next Gen Finals 2026",
+        "event_name": "ATP Next Gen Finals 2026",
+        "src": "https://www.fancode.com/skillup-uploads/cms-media/ATP-Next-Gen-Finals_fc-web.jpg",
+        "team_1": "ATP Next Gen Finals 2026",
+        "team_2": "Reggio Calabria, Italy",
+        "status": "UPCOMING",
+        "startTime": "03:00:00 PM 11-12-2026"
       },
       {
         "event_category": "Football",
@@ -448,6 +412,18 @@
         "team_2": "Al-Ahli Saudi FC",
         "status": "UPCOMING",
         "startTime": "11:00:00 PM 11-12-2026"
+      },
+      {
+        "event_category": "Football",
+        "match_id": 4247723,
+        "title": "Elche CF vs Sevilla FC (LALIGA 2026-27)",
+        "match_name": "Elche CF vs Sevilla FC",
+        "event_name": "LALIGA 2026-27",
+        "src": "https://www.fancode.com/skillup-uploads/cms-media/4247723_53004_ELC_SEV_FC-Web.png",
+        "team_1": "Elche CF",
+        "team_2": "Sevilla FC",
+        "status": "UPCOMING",
+        "startTime": "01:30:00 AM 12-12-2026"
       }
     ]
   }
