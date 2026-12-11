@@ -1,9 +1,9 @@
 {
-  "last_updated": "2026-12-11 16:20:56 UTC",
+  "last_updated": "2026-12-11 17:55:55 UTC",
   "matches": {
     "name": "Fancode Live Matches Data in Json",
     "telegram": "https://t.me/+rQTz5VL8CRpjNTZl",
-    "last update time": "09:40:53 PM 11-12-2026",
+    "last update time": "11:15:02 PM 11-12-2026",
     "matches": [
       {
         "event_category": "Cricket",
@@ -28,18 +28,6 @@
         "team_2": "Perth Scorchers",
         "status": "UPCOMING",
         "startTime": "03:20:00 PM 12-12-2026"
-      },
-      {
-        "event_category": "Football",
-        "match_id": 4250989,
-        "title": "Al-Ittihad vs Al-Ahli Saudi FC (Roshn Saudi League 2026-2027)",
-        "match_name": "Al-Ittihad vs Al-Ahli Saudi FC",
-        "event_name": "Roshn Saudi League 2026-2027",
-        "src": "https://www.fancode.com/skillup-uploads/cms-media/4250989_53025_ITT_AAS_FC-Web_1795077036189.png",
-        "team_1": "Al-Ittihad",
-        "team_2": "Al-Ahli Saudi FC",
-        "status": "UPCOMING",
-        "startTime": "11:00:00 PM 11-12-2026"
       },
       {
         "event_category": "Football",
@@ -103,6 +91,18 @@
       },
       {
         "event_category": "Cricket",
+        "match_id": 4250656,
+        "title": "South Africa vs Bangladesh (Bangladesh tour of South Africa, 2026)",
+        "match_name": "South Africa vs Bangladesh",
+        "event_name": "Bangladesh tour of South Africa, 2026",
+        "src": "https://www.fancode.com/skillup-uploads/cms-media/Cricket_FC-Web123.png",
+        "team_1": "South Africa",
+        "team_2": "Bangladesh",
+        "status": "UPCOMING",
+        "startTime": "09:30:00 PM 12-12-2026"
+      },
+      {
+        "event_category": "Cricket",
         "match_id": 4251097,
         "title": "Muscat Thunderers vs Majees Titans (Oman D20 2026)",
         "match_name": "Muscat Thunderers vs Majees Titans",
@@ -116,14 +116,26 @@
       {
         "event_category": "Cricket",
         "match_id": 4251329,
-        "title": "TBC vs TBC (Gelephu Men's T20I Series 2026)",
-        "match_name": "TBC vs TBC",
+        "title": "Bhutan vs Nepal A (Gelephu Men's T20I Series 2026)",
+        "match_name": "Bhutan vs Nepal A",
         "event_name": "Gelephu Men's T20I Series 2026",
-        "src": "https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_cricket-old.jpg",
-        "team_1": "TBC",
-        "team_2": "TBC",
+        "src": "https://www.fancode.com/skillup-uploads/cms-media/4251317_53177_BHU_NEP-A_fc-web.jpg",
+        "team_1": "Bhutan",
+        "team_2": "Nepal A",
         "status": "UPCOMING",
         "startTime": "01:00:00 PM 12-12-2026"
+      },
+      {
+        "event_category": "Cricket",
+        "match_id": 4251568,
+        "title": "Bengaluru Thunders vs UP Challengers (Super T10 League 2026)",
+        "match_name": "Bengaluru Thunders vs UP Challengers",
+        "event_name": "Super T10 League 2026",
+        "src": "https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png",
+        "team_1": "Bengaluru Thunders",
+        "team_2": "UP Challengers",
+        "status": "UPCOMING",
+        "startTime": "02:00:00 PM 12-12-2026"
       },
       {
         "event_category": "Hockey",
@@ -139,30 +151,6 @@
       },
       {
         "event_category": "Cricket",
-        "match_id": 4251568,
-        "title": "Bengaluru Thunders vs UP Challengers (Super T10 League 2026)",
-        "match_name": "Bengaluru Thunders vs UP Challengers",
-        "event_name": "Super T10 League 2026",
-        "src": "https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png",
-        "team_1": "Bengaluru Thunders",
-        "team_2": "UP Challengers",
-        "status": "UPCOMING",
-        "startTime": "02:00:00 PM 12-12-2026"
-      },
-      {
-        "event_category": "Cricket",
-        "match_id": 4250656,
-        "title": "South Africa vs Bangladesh (Bangladesh tour of South Africa, 2026)",
-        "match_name": "South Africa vs Bangladesh",
-        "event_name": "Bangladesh tour of South Africa, 2026",
-        "src": "https://www.fancode.com/skillup-uploads/cms-media/Cricket_FC-Web123.png",
-        "team_1": "South Africa",
-        "team_2": "Bangladesh",
-        "status": "UPCOMING",
-        "startTime": "09:30:00 PM 12-12-2026"
-      },
-      {
-        "event_category": "Cricket",
         "match_id": 4251098,
         "title": "IAS Invincibles vs Yalla Shabab Giants (Oman D20 2026)",
         "match_name": "IAS Invincibles vs Yalla Shabab Giants",
@@ -172,6 +160,18 @@
         "team_2": "Yalla Shabab Giants",
         "status": "UPCOMING",
         "startTime": "04:00:00 PM 12-12-2026"
+      },
+      {
+        "event_category": "Cricket",
+        "match_id": 4251569,
+        "title": "Mumbai Xtreme vs Delhi Legends (Super T10 League 2026)",
+        "match_name": "Mumbai Xtreme vs Delhi Legends",
+        "event_name": "Super T10 League 2026",
+        "src": "https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png",
+        "team_1": "Mumbai Xtreme",
+        "team_2": "Delhi Legends",
+        "status": "UPCOMING",
+        "startTime": "05:00:00 PM 12-12-2026"
       },
       {
         "event_category": "Football",
@@ -196,18 +196,6 @@
         "team_2": "Charlton Athletic F.C Women",
         "status": "UPCOMING",
         "startTime": "12:30:00 AM 12-12-2026"
-      },
-      {
-        "event_category": "Cricket",
-        "match_id": 4251569,
-        "title": "Mumbai Xtreme vs Delhi Legends (Super T10 League 2026)",
-        "match_name": "Mumbai Xtreme vs Delhi Legends",
-        "event_name": "Super T10 League 2026",
-        "src": "https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png",
-        "team_1": "Mumbai Xtreme",
-        "team_2": "Delhi Legends",
-        "status": "UPCOMING",
-        "startTime": "05:00:00 PM 12-12-2026"
       },
       {
         "event_category": "Football",
@@ -258,6 +246,18 @@
         "startTime": "08:00:00 PM 12-12-2026"
       },
       {
+        "event_category": "Golf",
+        "match_id": 4250890,
+        "title": "Day 1 - World Feed vs Naples, Florida (Grant Thornton Invitational 2026)",
+        "match_name": "Day 1 - World Feed",
+        "event_name": "Grant Thornton Invitational 2026",
+        "src": "https://www.fancode.com/skillup-uploads/cms-media/Grant-Thornton-Invitational_2026_1080_x_810.jpg",
+        "team_1": "Day 1 - World Feed",
+        "team_2": "Naples, Florida",
+        "status": "UPCOMING",
+        "startTime": "11:30:00 PM 11-12-2026"
+      },
+      {
         "event_category": "Cricket",
         "match_id": 4251099,
         "title": "Mustafa Fragrance House Strikers vs Royal Oman Stallions (Oman D20 2026)",
@@ -292,18 +292,6 @@
         "team_2": "London City Lionesses",
         "status": "UPCOMING",
         "startTime": "06:15:00 PM 12-12-2026"
-      },
-      {
-        "event_category": "Football",
-        "match_id": 4251312,
-        "title": "Almería vs Albacete (LALIGA Hypermotion 2026-27)",
-        "match_name": "Almería vs Albacete",
-        "event_name": "LALIGA Hypermotion 2026-27",
-        "src": "https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_Football-old-copy.jpg",
-        "team_1": "Almería",
-        "team_2": "Albacete",
-        "status": "UPCOMING",
-        "startTime": "01:00:00 AM 12-12-2026"
       },
       {
         "event_category": "Kabaddi",
@@ -343,6 +331,18 @@
       },
       {
         "event_category": "Football",
+        "match_id": 4251312,
+        "title": "Almería vs Albacete (LALIGA Hypermotion 2026-27)",
+        "match_name": "Almería vs Albacete",
+        "event_name": "LALIGA Hypermotion 2026-27",
+        "src": "https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_Football-old-copy.jpg",
+        "team_1": "Almería",
+        "team_2": "Albacete",
+        "status": "UPCOMING",
+        "startTime": "01:00:00 AM 12-12-2026"
+      },
+      {
+        "event_category": "Football",
         "match_id": 4251204,
         "title": "Charlton Athletic F.C vs Swansea City A.F.C. (EFL Championship 2026-27)",
         "match_name": "Charlton Athletic F.C vs Swansea City A.F.C.",
@@ -354,16 +354,28 @@
         "startTime": "08:30:00 PM 12-12-2026"
       },
       {
-        "event_category": "Golf",
-        "match_id": 4250890,
-        "title": "Day 1 - World Feed vs Naples, Florida (Grant Thornton Invitational 2026)",
-        "match_name": "Day 1 - World Feed",
-        "event_name": "Grant Thornton Invitational 2026",
-        "src": "https://www.fancode.com/skillup-uploads/cms-media/Grant-Thornton-Invitational_2026_1080_x_810.jpg",
-        "team_1": "Day 1 - World Feed",
-        "team_2": "Naples, Florida",
+        "event_category": "Cricket",
+        "match_id": 4251262,
+        "title": "West Indies Women vs Pakistan Women (Pakistan Women tour of West Indies, 2026)",
+        "match_name": "West Indies Women vs Pakistan Women",
+        "event_name": "Pakistan Women tour of West Indies, 2026",
+        "src": "https://www.fancode.com/skillup-uploads/cms-media/ahahah_1796392308621.png",
+        "team_1": "West Indies Women",
+        "team_2": "Pakistan Women",
         "status": "UPCOMING",
-        "startTime": "11:30:00 PM 11-12-2026"
+        "startTime": "04:00:00 AM 13-12-2026"
+      },
+      {
+        "event_category": "Football",
+        "match_id": 4247718,
+        "title": "Real Betis vs Racing Club de Santander (LALIGA 2026-27)",
+        "match_name": "Real Betis vs Racing Club de Santander",
+        "event_name": "LALIGA 2026-27",
+        "src": "https://www.fancode.com/skillup-uploads/cms-media/4247718_53004_RB_RAC_FC-Web.png",
+        "team_1": "Real Betis",
+        "team_2": "Racing Club de Santander",
+        "status": "UPCOMING",
+        "startTime": "01:30:00 AM 13-12-2026"
       },
       {
         "event_category": "Hockey",
