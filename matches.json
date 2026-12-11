@@ -1,21 +1,21 @@
 {
-  "last_updated": "2026-12-11 01:22:21 UTC",
+  "last_updated": "2026-12-11 03:06:52 UTC",
   "matches": {
     "name": "Fancode Live Matches Data in Json",
     "telegram": "https://t.me/+rQTz5VL8CRpjNTZl",
-    "last update time": "06:39:18 AM 11-12-2026",
+    "last update time": "08:32:51 AM 11-12-2026",
     "matches": [
       {
         "event_category": "Cricket",
-        "match_id": 4250959,
-        "title": "Australia vs New Zealand (New Zealand tour of Australia, 2026/27)",
-        "match_name": "Australia vs New Zealand",
-        "event_name": "New Zealand tour of Australia, 2026/27",
-        "src": "https://www.fancode.com/skillup-uploads/cms-media/Australia-vs-New-Zealand-Test-Series-Web-psd.png",
-        "team_1": "Australia",
-        "team_2": "New Zealand",
-        "status": "PAUSED",
-        "startTime": "07:50:00 AM 09-12-2026"
+        "match_id": 4251327,
+        "title": "Maldives vs Nepal A (Gelephu Men's T20I Series 2026)",
+        "match_name": "Maldives vs Nepal A",
+        "event_name": "Gelephu Men's T20I Series 2026",
+        "src": "https://www.fancode.com/skillup-uploads/cms-media/4251326_53177_MDV_NEP-A_fc-web.jpg",
+        "team_1": "Maldives",
+        "team_2": "Nepal A",
+        "status": "UPCOMING",
+        "startTime": "09:00:00 AM 11-12-2026"
       },
       {
         "event_category": "Cricket",
@@ -28,6 +28,18 @@
         "team_2": "Chennai Kings",
         "status": "UPCOMING",
         "startTime": "11:00:00 AM 11-12-2026"
+      },
+      {
+        "event_category": "Cricket",
+        "match_id": 4251328,
+        "title": "Bhutan vs Thailand (Gelephu Men's T20I Series 2026)",
+        "match_name": "Bhutan vs Thailand",
+        "event_name": "Gelephu Men's T20I Series 2026",
+        "src": "https://www.fancode.com/skillup-uploads/cms-media/4251322_53177_BHU_THA_fc-web.jpg",
+        "team_1": "Bhutan",
+        "team_2": "Thailand",
+        "status": "UPCOMING",
+        "startTime": "01:00:00 PM 11-12-2026"
       },
       {
         "event_category": "Cricket",
@@ -150,28 +162,16 @@
         "startTime": "01:30:00 AM 12-12-2026"
       },
       {
-        "event_category": "Badminton",
-        "match_id": 4251341,
-        "title": "Court 1 vs China (HSBC BWF World Tour Finals China 2026)",
-        "match_name": "Court 1",
-        "event_name": "HSBC BWF World Tour Finals China 2026",
-        "src": "https://www.fancode.com/skillup-uploads/cms-media/HSBC-BWF-Web.png",
-        "team_1": "Court 1",
-        "team_2": "China",
+        "event_category": "Hockey",
+        "match_id": 4251353,
+        "title": "Great Britain vs France (FIH Pro League Men's Season 8 2026)",
+        "match_name": "Great Britain vs France",
+        "event_name": "FIH Pro League Men's Season 8 2026",
+        "src": "https://www.fancode.com/skillup-uploads/cms-media/FIH_PRO_league_Men_2026_FC-WEB.jpg",
+        "team_1": "Great Britain",
+        "team_2": "France",
         "status": "UPCOMING",
-        "startTime": "07:00:00 AM 11-12-2026"
-      },
-      {
-        "event_category": "Badminton",
-        "match_id": 4251342,
-        "title": "Court 2 vs China (HSBC BWF World Tour Finals China 2026)",
-        "match_name": "Court 2",
-        "event_name": "HSBC BWF World Tour Finals China 2026",
-        "src": "https://www.fancode.com/skillup-uploads/cms-media/HSBC-BWF-Web.png",
-        "team_1": "Court 2",
-        "team_2": "China",
-        "status": "UPCOMING",
-        "startTime": "07:00:00 AM 11-12-2026"
+        "startTime": "03:30:00 AM 12-12-2026"
       },
       {
         "event_category": "Football",
@@ -196,18 +196,6 @@
         "team_2": "Charlton Athletic F.C Women",
         "status": "UPCOMING",
         "startTime": "12:30:00 AM 12-12-2026"
-      },
-      {
-        "event_category": "Hockey",
-        "match_id": 4251353,
-        "title": "Great Britain vs France (FIH Pro League Men's Season 8 2026)",
-        "match_name": "Great Britain vs France",
-        "event_name": "FIH Pro League Men's Season 8 2026",
-        "src": "https://www.fancode.com/skillup-uploads/cms-media/FIH_PRO_league_Men_2026_FC-WEB.jpg",
-        "team_1": "Great Britain",
-        "team_2": "France",
-        "status": "UPCOMING",
-        "startTime": "03:30:00 AM 12-12-2026"
       },
       {
         "event_category": "Cricket",
@@ -244,6 +232,18 @@
         "team_2": "Albacete",
         "status": "UPCOMING",
         "startTime": "01:00:00 AM 12-12-2026"
+      },
+      {
+        "event_category": "Cricket",
+        "match_id": 4251567,
+        "title": "Chennai Kings vs Delhi Legends (Super T10 League 2026)",
+        "match_name": "Chennai Kings vs Delhi Legends",
+        "event_name": "Super T10 League 2026",
+        "src": "https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png",
+        "team_1": "Chennai Kings",
+        "team_2": "Delhi Legends",
+        "status": "UPCOMING",
+        "startTime": "11:00:00 AM 12-12-2026"
       },
       {
         "event_category": "Football",
@@ -307,18 +307,6 @@
       },
       {
         "event_category": "Cricket",
-        "match_id": 4251567,
-        "title": "Chennai Kings vs Delhi Legends (Super T10 League 2026)",
-        "match_name": "Chennai Kings vs Delhi Legends",
-        "event_name": "Super T10 League 2026",
-        "src": "https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png",
-        "team_1": "Chennai Kings",
-        "team_2": "Delhi Legends",
-        "status": "UPCOMING",
-        "startTime": "11:00:00 AM 12-12-2026"
-      },
-      {
-        "event_category": "Cricket",
         "match_id": 4251097,
         "title": "Muscat Thunderers vs Majees Titans (Oman D20 2026)",
         "match_name": "Muscat Thunderers vs Majees Titans",
@@ -340,6 +328,18 @@
         "team_2": "Perth Scorchers",
         "status": "UPCOMING",
         "startTime": "02:40:00 PM 12-12-2026"
+      },
+      {
+        "event_category": "Cricket",
+        "match_id": 4251568,
+        "title": "Bengaluru Thunders vs UP Challengers (Super T10 League 2026)",
+        "match_name": "Bengaluru Thunders vs UP Challengers",
+        "event_name": "Super T10 League 2026",
+        "src": "https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png",
+        "team_1": "Bengaluru Thunders",
+        "team_2": "UP Challengers",
+        "status": "UPCOMING",
+        "startTime": "02:00:00 PM 12-12-2026"
       },
       {
         "event_category": "Hockey",
@@ -367,42 +367,6 @@
       },
       {
         "event_category": "Cricket",
-        "match_id": 4251568,
-        "title": "Bengaluru Thunders vs UP Challengers (Super T10 League 2026)",
-        "match_name": "Bengaluru Thunders vs UP Challengers",
-        "event_name": "Super T10 League 2026",
-        "src": "https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png",
-        "team_1": "Bengaluru Thunders",
-        "team_2": "UP Challengers",
-        "status": "UPCOMING",
-        "startTime": "02:00:00 PM 12-12-2026"
-      },
-      {
-        "event_category": "Football",
-        "match_id": 4249870,
-        "title": "Auckland vs Sydney FC (A-League 2026-27)",
-        "match_name": "Auckland vs Sydney FC",
-        "event_name": "A-League 2026-27",
-        "src": "https://www.fancode.com/skillup-uploads/cms-media/4249870_53101_AFC_SYD_fc-Web_1792223292653.jpg",
-        "team_1": "Auckland",
-        "team_2": "Sydney FC",
-        "status": "UPCOMING",
-        "startTime": "09:30:00 AM 12-12-2026"
-      },
-      {
-        "event_category": "Golf",
-        "match_id": 4250891,
-        "title": "Day 1 - Featured Groups vs Naples, Florida (Grant Thornton Invitational 2026)",
-        "match_name": "Day 1 - Featured Groups",
-        "event_name": "Grant Thornton Invitational 2026",
-        "src": "https://www.fancode.com/skillup-uploads/cms-media/Grant-Thornton-Invitational_2026_1080_x_810.jpg",
-        "team_1": "Day 1 - Featured Groups",
-        "team_2": "Naples, Florida",
-        "status": "UPCOMING",
-        "startTime": "07:30:00 PM 11-12-2026"
-      },
-      {
-        "event_category": "Cricket",
         "match_id": 4250656,
         "title": "South Africa vs Bangladesh (Bangladesh tour of South Africa, 2026)",
         "match_name": "South Africa vs Bangladesh",
@@ -426,16 +390,40 @@
         "startTime": "04:00:00 PM 12-12-2026"
       },
       {
+        "event_category": "Football",
+        "match_id": 4249870,
+        "title": "Auckland vs Sydney FC (A-League 2026-27)",
+        "match_name": "Auckland vs Sydney FC",
+        "event_name": "A-League 2026-27",
+        "src": "https://www.fancode.com/skillup-uploads/cms-media/4249870_53101_AFC_SYD_fc-Web_1792223292653.jpg",
+        "team_1": "Auckland",
+        "team_2": "Sydney FC",
+        "status": "UPCOMING",
+        "startTime": "09:30:00 AM 12-12-2026"
+      },
+      {
+        "event_category": "Cricket",
+        "match_id": 4251569,
+        "title": "Mumbai Xtreme vs Delhi Legends (Super T10 League 2026)",
+        "match_name": "Mumbai Xtreme vs Delhi Legends",
+        "event_name": "Super T10 League 2026",
+        "src": "https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png",
+        "team_1": "Mumbai Xtreme",
+        "team_2": "Delhi Legends",
+        "status": "UPCOMING",
+        "startTime": "05:00:00 PM 12-12-2026"
+      },
+      {
         "event_category": "Golf",
-        "match_id": 4250890,
-        "title": "Day 1 - World Feed vs Naples, Florida (Grant Thornton Invitational 2026)",
-        "match_name": "Day 1 - World Feed",
+        "match_id": 4250891,
+        "title": "Day 1 - Featured Groups vs Naples, Florida (Grant Thornton Invitational 2026)",
+        "match_name": "Day 1 - Featured Groups",
         "event_name": "Grant Thornton Invitational 2026",
         "src": "https://www.fancode.com/skillup-uploads/cms-media/Grant-Thornton-Invitational_2026_1080_x_810.jpg",
-        "team_1": "Day 1 - World Feed",
+        "team_1": "Day 1 - Featured Groups",
         "team_2": "Naples, Florida",
         "status": "UPCOMING",
-        "startTime": "11:30:00 PM 11-12-2026"
+        "startTime": "07:30:00 PM 11-12-2026"
       }
     ]
   }
