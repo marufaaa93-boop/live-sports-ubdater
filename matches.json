@@ -1,9 +1,9 @@
 {
-  "last_updated": "2026-12-11 22:43:31 UTC",
+  "last_updated": "2026-12-11 23:43:57 UTC",
   "matches": {
     "name": "Fancode Live Matches Data in Json",
     "telegram": "https://t.me/+rQTz5VL8CRpjNTZl",
-    "last update time": "04:04:00 AM 12-12-2026",
+    "last update time": "05:05:05 AM 12-12-2026",
     "matches": [
       {
         "event_category": "Cricket",
@@ -163,6 +163,18 @@
       },
       {
         "event_category": "Cricket",
+        "match_id": 4251262,
+        "title": "West Indies Women vs Pakistan Women (Pakistan Women tour of West Indies, 2026)",
+        "match_name": "West Indies Women vs Pakistan Women",
+        "event_name": "Pakistan Women tour of West Indies, 2026",
+        "src": "https://www.fancode.com/skillup-uploads/cms-media/ahahah_1796392308621.png",
+        "team_1": "West Indies Women",
+        "team_2": "Pakistan Women",
+        "status": "UPCOMING",
+        "startTime": "04:00:00 AM 13-12-2026"
+      },
+      {
+        "event_category": "Cricket",
         "match_id": 4251075,
         "title": "Desert Vipers vs Abu Dhabi Knight Riders (DP World ILT20 2026)",
         "match_name": "Desert Vipers vs Abu Dhabi Knight Riders",
@@ -210,18 +222,6 @@
         "startTime": "08:45:00 PM 12-12-2026"
       },
       {
-        "event_category": "Cricket",
-        "match_id": 4251262,
-        "title": "West Indies Women vs Pakistan Women (Pakistan Women tour of West Indies, 2026)",
-        "match_name": "West Indies Women vs Pakistan Women",
-        "event_name": "Pakistan Women tour of West Indies, 2026",
-        "src": "https://www.fancode.com/skillup-uploads/cms-media/ahahah_1796392308621.png",
-        "team_1": "West Indies Women",
-        "team_2": "Pakistan Women",
-        "status": "UPCOMING",
-        "startTime": "04:00:00 AM 13-12-2026"
-      },
-      {
         "event_category": "Football",
         "match_id": 4247727,
         "title": "Malaga vs FC Barcelona (LALIGA 2026-27)",
@@ -258,18 +258,6 @@
         "startTime": "06:15:00 PM 12-12-2026"
       },
       {
-        "event_category": "Kabaddi",
-        "match_id": 4251590,
-        "title": "Amdavad Heritage Heroes vs Jamnagar Warriors (Gujarat Kabaddi League 2026)",
-        "match_name": "Amdavad Heritage Heroes vs Jamnagar Warriors",
-        "event_name": "Gujarat Kabaddi League 2026",
-        "src": "https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_Kabaddi-old-copy.jpg",
-        "team_1": "Amdavad Heritage Heroes",
-        "team_2": "Jamnagar Warriors",
-        "status": "UPCOMING",
-        "startTime": "07:00:00 PM 12-12-2026"
-      },
-      {
         "event_category": "Football",
         "match_id": 4247718,
         "title": "Real Betis vs Racing Club de Santander (LALIGA 2026-27)",
@@ -280,6 +268,30 @@
         "team_2": "Racing Club de Santander",
         "status": "UPCOMING",
         "startTime": "01:30:00 AM 13-12-2026"
+      },
+      {
+        "event_category": "Hockey",
+        "match_id": 4251423,
+        "title": "Great Britain Women vs China Women (FIH Pro League Women's Season 8 2026)",
+        "match_name": "Great Britain Women vs China Women",
+        "event_name": "FIH Pro League Women's Season 8 2026",
+        "src": "https://www.fancode.com/skillup-uploads/cms-media/4251423_53183_GBR-W_CHN-W_FC-WEB.jpg",
+        "team_1": "Great Britain Women",
+        "team_2": "China Women",
+        "status": "UPCOMING",
+        "startTime": "06:00:00 AM 12-12-2026"
+      },
+      {
+        "event_category": "Kabaddi",
+        "match_id": 4251590,
+        "title": "Amdavad Heritage Heroes vs Jamnagar Warriors (Gujarat Kabaddi League 2026)",
+        "match_name": "Amdavad Heritage Heroes vs Jamnagar Warriors",
+        "event_name": "Gujarat Kabaddi League 2026",
+        "src": "https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_Kabaddi-old-copy.jpg",
+        "team_1": "Amdavad Heritage Heroes",
+        "team_2": "Jamnagar Warriors",
+        "status": "UPCOMING",
+        "startTime": "07:00:00 PM 12-12-2026"
       },
       {
         "event_category": "Football",
@@ -294,18 +306,6 @@
         "startTime": "08:30:00 PM 12-12-2026"
       },
       {
-        "event_category": "Football",
-        "match_id": 4251313,
-        "title": "Las Palmas vs RC Celta Fortuna (LALIGA Hypermotion 2026-27)",
-        "match_name": "Las Palmas vs RC Celta Fortuna",
-        "event_name": "LALIGA Hypermotion 2026-27",
-        "src": "https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_Football-old-copy.jpg",
-        "team_1": "Las Palmas",
-        "team_2": "RC Celta Fortuna",
-        "status": "UPCOMING",
-        "startTime": "01:30:00 AM 13-12-2026"
-      },
-      {
         "event_category": "Hockey",
         "match_id": 4251354,
         "title": "Argentina vs France (FIH Pro League Men's Season 8 2026)",
@@ -316,6 +316,18 @@
         "team_2": "France",
         "status": "UPCOMING",
         "startTime": "03:30:00 AM 13-12-2026"
+      },
+      {
+        "event_category": "Football",
+        "match_id": 4251313,
+        "title": "Las Palmas vs RC Celta Fortuna (LALIGA Hypermotion 2026-27)",
+        "match_name": "Las Palmas vs RC Celta Fortuna",
+        "event_name": "LALIGA Hypermotion 2026-27",
+        "src": "https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_Football-old-copy.jpg",
+        "team_1": "Las Palmas",
+        "team_2": "RC Celta Fortuna",
+        "status": "UPCOMING",
+        "startTime": "01:30:00 AM 13-12-2026"
       },
       {
         "event_category": "Kabaddi",
@@ -352,18 +364,6 @@
         "team_2": "Gandhinagar Garudas",
         "status": "UPCOMING",
         "startTime": "10:00:00 PM 12-12-2026"
-      },
-      {
-        "event_category": "Hockey",
-        "match_id": 4251423,
-        "title": "Great Britain Women vs China Women (FIH Pro League Women's Season 8 2026)",
-        "match_name": "Great Britain Women vs China Women",
-        "event_name": "FIH Pro League Women's Season 8 2026",
-        "src": "https://www.fancode.com/skillup-uploads/cms-media/4251423_53183_GBR-W_CHN-W_FC-WEB.jpg",
-        "team_1": "Great Britain Women",
-        "team_2": "China Women",
-        "status": "UPCOMING",
-        "startTime": "06:00:00 AM 12-12-2026"
       },
       {
         "event_category": "Badminton",
@@ -438,16 +438,16 @@
         "startTime": "03:00:00 PM 12-12-2026"
       },
       {
-        "event_category": "Golf",
-        "match_id": 4250893,
-        "title": "Day 2 - Featured Groups vs Naples, Florida (Grant Thornton Invitational 2026)",
-        "match_name": "Day 2 - Featured Groups",
-        "event_name": "Grant Thornton Invitational 2026",
-        "src": "https://www.fancode.com/skillup-uploads/cms-media/Grant-Thornton-Invitational_2026_1080_x_810.jpg",
-        "team_1": "Day 2 - Featured Groups",
-        "team_2": "Naples, Florida",
+        "event_category": "Cricket",
+        "match_id": 4251188,
+        "title": "Uganda vs Kuwait (ICC Cricket World Cup Qualifiers Playoff, 2026)",
+        "match_name": "Uganda vs Kuwait",
+        "event_name": "ICC Cricket World Cup Qualifiers Playoff, 2026",
+        "src": "https://www.fancode.com/skillup-uploads/cms-media/4251188_53172_UGA_KUW_FC-Web.png",
+        "team_1": "Uganda",
+        "team_2": "Kuwait",
         "status": "UPCOMING",
-        "startTime": "09:30:00 PM 12-12-2026"
+        "startTime": "08:45:00 AM 13-12-2026"
       }
     ]
   }
