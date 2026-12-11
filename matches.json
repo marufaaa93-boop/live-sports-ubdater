@@ -1,9 +1,9 @@
 {
-  "last_updated": "2026-12-11 17:55:55 UTC",
+  "last_updated": "2026-12-11 18:59:54 UTC",
   "matches": {
     "name": "Fancode Live Matches Data in Json",
     "telegram": "https://t.me/+rQTz5VL8CRpjNTZl",
-    "last update time": "11:15:02 PM 11-12-2026",
+    "last update time": "12:17:17 AM 12-12-2026",
     "matches": [
       {
         "event_category": "Cricket",
@@ -28,6 +28,18 @@
         "team_2": "Perth Scorchers",
         "status": "UPCOMING",
         "startTime": "03:20:00 PM 12-12-2026"
+      },
+      {
+        "event_category": "Cricket",
+        "match_id": 4250656,
+        "title": "South Africa vs Bangladesh (Bangladesh tour of South Africa, 2026)",
+        "match_name": "South Africa vs Bangladesh",
+        "event_name": "Bangladesh tour of South Africa, 2026",
+        "src": "https://www.fancode.com/skillup-uploads/cms-media/Cricket_FC-Web123.png",
+        "team_1": "South Africa",
+        "team_2": "Bangladesh",
+        "status": "UPCOMING",
+        "startTime": "09:30:00 PM 12-12-2026"
       },
       {
         "event_category": "Football",
@@ -88,18 +100,6 @@
         "team_2": "Delhi Legends",
         "status": "UPCOMING",
         "startTime": "11:00:00 AM 12-12-2026"
-      },
-      {
-        "event_category": "Cricket",
-        "match_id": 4250656,
-        "title": "South Africa vs Bangladesh (Bangladesh tour of South Africa, 2026)",
-        "match_name": "South Africa vs Bangladesh",
-        "event_name": "Bangladesh tour of South Africa, 2026",
-        "src": "https://www.fancode.com/skillup-uploads/cms-media/Cricket_FC-Web123.png",
-        "team_1": "South Africa",
-        "team_2": "Bangladesh",
-        "status": "UPCOMING",
-        "startTime": "09:30:00 PM 12-12-2026"
       },
       {
         "event_category": "Cricket",
@@ -175,27 +175,15 @@
       },
       {
         "event_category": "Football",
-        "match_id": 4250776,
-        "title": "Everton Women vs Arsenal Women (Barclays Women's Super League 2026-27)",
-        "match_name": "Everton Women vs Arsenal Women",
-        "event_name": "Barclays Women's Super League 2026-27",
-        "src": "https://www.fancode.com/skillup-uploads/cms-media/4250776_53038_EVE-W_ARS-W_fc-web.jpg",
-        "team_1": "Everton Women",
-        "team_2": "Arsenal Women",
+        "match_id": 4251312,
+        "title": "Almería vs Albacete (LALIGA Hypermotion 2026-27)",
+        "match_name": "Almería vs Albacete",
+        "event_name": "LALIGA Hypermotion 2026-27",
+        "src": "https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_Football-old-copy.jpg",
+        "team_1": "Almería",
+        "team_2": "Albacete",
         "status": "UPCOMING",
-        "startTime": "12:30:00 AM 12-12-2026"
-      },
-      {
-        "event_category": "Football",
-        "match_id": 4250777,
-        "title": "Tottenham Hotspur Women vs Charlton Athletic F.C Women (Barclays Women's Super League 2026-27)",
-        "match_name": "Tottenham Hotspur Women vs Charlton Athletic F.C Women",
-        "event_name": "Barclays Women's Super League 2026-27",
-        "src": "https://www.fancode.com/skillup-uploads/cms-media/4250777_53038_TOT-W_CHL-W_fc-web.jpg",
-        "team_1": "Tottenham Hotspur Women",
-        "team_2": "Charlton Athletic F.C Women",
-        "status": "UPCOMING",
-        "startTime": "12:30:00 AM 12-12-2026"
+        "startTime": "01:00:00 AM 12-12-2026"
       },
       {
         "event_category": "Football",
@@ -246,18 +234,6 @@
         "startTime": "08:00:00 PM 12-12-2026"
       },
       {
-        "event_category": "Golf",
-        "match_id": 4250890,
-        "title": "Day 1 - World Feed vs Naples, Florida (Grant Thornton Invitational 2026)",
-        "match_name": "Day 1 - World Feed",
-        "event_name": "Grant Thornton Invitational 2026",
-        "src": "https://www.fancode.com/skillup-uploads/cms-media/Grant-Thornton-Invitational_2026_1080_x_810.jpg",
-        "team_1": "Day 1 - World Feed",
-        "team_2": "Naples, Florida",
-        "status": "UPCOMING",
-        "startTime": "11:30:00 PM 11-12-2026"
-      },
-      {
         "event_category": "Cricket",
         "match_id": 4251099,
         "title": "Mustafa Fragrance House Strikers vs Royal Oman Stallions (Oman D20 2026)",
@@ -294,18 +270,6 @@
         "startTime": "06:15:00 PM 12-12-2026"
       },
       {
-        "event_category": "Kabaddi",
-        "match_id": 4251590,
-        "title": "Amdavad Heritage Heroes vs Jamnagar Warriors (Gujarat Kabaddi League 2026)",
-        "match_name": "Amdavad Heritage Heroes vs Jamnagar Warriors",
-        "event_name": "Gujarat Kabaddi League 2026",
-        "src": "https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_Kabaddi-old-copy.jpg",
-        "team_1": "Amdavad Heritage Heroes",
-        "team_2": "Jamnagar Warriors",
-        "status": "UPCOMING",
-        "startTime": "07:00:00 PM 12-12-2026"
-      },
-      {
         "event_category": "Football",
         "match_id": 4247727,
         "title": "Malaga vs FC Barcelona (LALIGA 2026-27)",
@@ -330,28 +294,16 @@
         "startTime": "11:00:00 PM 12-12-2026"
       },
       {
-        "event_category": "Football",
-        "match_id": 4251312,
-        "title": "Almería vs Albacete (LALIGA Hypermotion 2026-27)",
-        "match_name": "Almería vs Albacete",
-        "event_name": "LALIGA Hypermotion 2026-27",
-        "src": "https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_Football-old-copy.jpg",
-        "team_1": "Almería",
-        "team_2": "Albacete",
+        "event_category": "Kabaddi",
+        "match_id": 4251590,
+        "title": "Amdavad Heritage Heroes vs Jamnagar Warriors (Gujarat Kabaddi League 2026)",
+        "match_name": "Amdavad Heritage Heroes vs Jamnagar Warriors",
+        "event_name": "Gujarat Kabaddi League 2026",
+        "src": "https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_Kabaddi-old-copy.jpg",
+        "team_1": "Amdavad Heritage Heroes",
+        "team_2": "Jamnagar Warriors",
         "status": "UPCOMING",
-        "startTime": "01:00:00 AM 12-12-2026"
-      },
-      {
-        "event_category": "Football",
-        "match_id": 4251204,
-        "title": "Charlton Athletic F.C vs Swansea City A.F.C. (EFL Championship 2026-27)",
-        "match_name": "Charlton Athletic F.C vs Swansea City A.F.C.",
-        "event_name": "EFL Championship 2026-27",
-        "src": "https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_Football-old-copy.jpg",
-        "team_1": "Charlton Athletic F.C",
-        "team_2": "Swansea City A.F.C.",
-        "status": "UPCOMING",
-        "startTime": "08:30:00 PM 12-12-2026"
+        "startTime": "07:00:00 PM 12-12-2026"
       },
       {
         "event_category": "Cricket",
@@ -364,6 +316,18 @@
         "team_2": "Pakistan Women",
         "status": "UPCOMING",
         "startTime": "04:00:00 AM 13-12-2026"
+      },
+      {
+        "event_category": "Football",
+        "match_id": 4251204,
+        "title": "Charlton Athletic F.C vs Swansea City A.F.C. (EFL Championship 2026-27)",
+        "match_name": "Charlton Athletic F.C vs Swansea City A.F.C.",
+        "event_name": "EFL Championship 2026-27",
+        "src": "https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_Football-old-copy.jpg",
+        "team_1": "Charlton Athletic F.C",
+        "team_2": "Swansea City A.F.C.",
+        "status": "UPCOMING",
+        "startTime": "08:30:00 PM 12-12-2026"
       },
       {
         "event_category": "Football",
