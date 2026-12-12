@@ -1,22 +1,10 @@
 {
-  "last_updated": "2026-12-12 00:40:24 UTC",
+  "last_updated": "2026-12-12 02:28:32 UTC",
   "matches": {
     "name": "Fancode Live Matches Data in Json",
     "telegram": "https://t.me/+rQTz5VL8CRpjNTZl",
-    "last update time": "06:06:12 AM 12-12-2026",
+    "last update time": "07:49:16 AM 12-12-2026",
     "matches": [
-      {
-        "event_category": "Cricket",
-        "match_id": 4250959,
-        "title": "Australia vs New Zealand (New Zealand tour of Australia, 2026-27)",
-        "match_name": "Australia vs New Zealand",
-        "event_name": "New Zealand tour of Australia, 2026-27",
-        "src": "https://www.fancode.com/skillup-uploads/cms-media/Australia-vs-New-Zealand-Test-Series-Web-psd.png",
-        "team_1": "Australia",
-        "team_2": "New Zealand",
-        "status": "PAUSED",
-        "startTime": "07:50:00 AM 09-12-2026"
-      },
       {
         "event_category": "Cricket",
         "match_id": 4251267,
@@ -64,6 +52,18 @@
         "team_2": "Canada",
         "status": "UPCOMING",
         "startTime": "08:45:00 AM 12-12-2026"
+      },
+      {
+        "event_category": "Cricket",
+        "match_id": 4251262,
+        "title": "West Indies Women vs Pakistan Women (Pakistan Women tour of West Indies, 2026)",
+        "match_name": "West Indies Women vs Pakistan Women",
+        "event_name": "Pakistan Women tour of West Indies, 2026",
+        "src": "https://www.fancode.com/skillup-uploads/cms-media/ahahah_1796392308621.png",
+        "team_1": "West Indies Women",
+        "team_2": "Pakistan Women",
+        "status": "UPCOMING",
+        "startTime": "04:00:00 AM 13-12-2026"
       },
       {
         "event_category": "Cricket",
@@ -127,18 +127,6 @@
       },
       {
         "event_category": "Cricket",
-        "match_id": 4251262,
-        "title": "West Indies Women vs Pakistan Women (Pakistan Women tour of West Indies, 2026)",
-        "match_name": "West Indies Women vs Pakistan Women",
-        "event_name": "Pakistan Women tour of West Indies, 2026",
-        "src": "https://www.fancode.com/skillup-uploads/cms-media/ahahah_1796392308621.png",
-        "team_1": "West Indies Women",
-        "team_2": "Pakistan Women",
-        "status": "UPCOMING",
-        "startTime": "04:00:00 AM 13-12-2026"
-      },
-      {
-        "event_category": "Cricket",
         "match_id": 4251569,
         "title": "Mumbai Xtreme vs Delhi Legends (Super T10 League 2026)",
         "match_name": "Mumbai Xtreme vs Delhi Legends",
@@ -160,18 +148,6 @@
         "team_2": "West Bromwich Albion F.C.",
         "status": "UPCOMING",
         "startTime": "06:00:00 PM 12-12-2026"
-      },
-      {
-        "event_category": "Football",
-        "match_id": 4247726,
-        "title": "Levante vs Deportivo Alaves (LALIGA 2026-27)",
-        "match_name": "Levante vs Deportivo Alaves",
-        "event_name": "LALIGA 2026-27",
-        "src": "https://www.fancode.com/skillup-uploads/cms-media/4247726_53004_LET_ALA_FC-Web.png",
-        "team_1": "Levante",
-        "team_2": "Deportivo Alaves",
-        "status": "UPCOMING",
-        "startTime": "06:30:00 PM 12-12-2026"
       },
       {
         "event_category": "Cricket",
@@ -196,6 +172,18 @@
         "team_2": "UP Challengers",
         "status": "UPCOMING",
         "startTime": "08:00:00 PM 12-12-2026"
+      },
+      {
+        "event_category": "Football",
+        "match_id": 4247726,
+        "title": "Levante vs Deportivo Alaves (LALIGA 2026-27)",
+        "match_name": "Levante vs Deportivo Alaves",
+        "event_name": "LALIGA 2026-27",
+        "src": "https://www.fancode.com/skillup-uploads/cms-media/4247726_53004_LET_ALA_FC-Web.png",
+        "team_1": "Levante",
+        "team_2": "Deportivo Alaves",
+        "status": "UPCOMING",
+        "startTime": "06:30:00 PM 12-12-2026"
       },
       {
         "event_category": "Cricket",
@@ -282,18 +270,6 @@
         "startTime": "07:00:00 PM 12-12-2026"
       },
       {
-        "event_category": "Badminton",
-        "match_id": 4251345,
-        "title": "Semi-Final 1: Court 1 vs China (HSBC BWF World Tour Finals China 2026)",
-        "match_name": "Semi-Final 1: Court 1",
-        "event_name": "HSBC BWF World Tour Finals China 2026",
-        "src": "https://www.fancode.com/skillup-uploads/cms-media/HSBC-BWF-Web.png",
-        "team_1": "Semi-Final 1: Court 1",
-        "team_2": "China",
-        "status": "UPCOMING",
-        "startTime": "07:00:00 AM 12-12-2026"
-      },
-      {
         "event_category": "Football",
         "match_id": 4251204,
         "title": "Charlton Athletic F.C vs Swansea City A.F.C. (EFL Championship 2026-27)",
@@ -330,6 +306,30 @@
         "startTime": "01:30:00 AM 13-12-2026"
       },
       {
+        "event_category": "Cricket",
+        "match_id": 4251188,
+        "title": "Uganda vs Kuwait (ICC Cricket World Cup Qualifiers Playoff, 2026)",
+        "match_name": "Uganda vs Kuwait",
+        "event_name": "ICC Cricket World Cup Qualifiers Playoff, 2026",
+        "src": "https://www.fancode.com/skillup-uploads/cms-media/4251188_53172_UGA_KUW_FC-Web.png",
+        "team_1": "Uganda",
+        "team_2": "Kuwait",
+        "status": "UPCOMING",
+        "startTime": "08:45:00 AM 13-12-2026"
+      },
+      {
+        "event_category": "Cricket",
+        "match_id": 4251189,
+        "title": "United Arab Emirates vs Italy (ICC Cricket World Cup Qualifiers Playoff, 2026)",
+        "match_name": "United Arab Emirates vs Italy",
+        "event_name": "ICC Cricket World Cup Qualifiers Playoff, 2026",
+        "src": "https://www.fancode.com/skillup-uploads/cms-media/4251189_53172_UAE_ITA_FC-Web.png",
+        "team_1": "United Arab Emirates",
+        "team_2": "Italy",
+        "status": "UPCOMING",
+        "startTime": "08:45:00 AM 13-12-2026"
+      },
+      {
         "event_category": "Kabaddi",
         "match_id": 4251591,
         "title": "Bharuch Lions vs Baroda Super Raiders (Gujarat Kabaddi League 2026)",
@@ -340,6 +340,18 @@
         "team_2": "Baroda Super Raiders",
         "status": "UPCOMING",
         "startTime": "08:00:00 PM 12-12-2026"
+      },
+      {
+        "event_category": "Cricket",
+        "match_id": 4251330,
+        "title": "TBC vs TBC (Gelephu Men's T20I Series 2026)",
+        "match_name": "TBC vs TBC",
+        "event_name": "Gelephu Men's T20I Series 2026",
+        "src": "https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_cricket-old.jpg",
+        "team_1": "TBC",
+        "team_2": "TBC",
+        "status": "UPCOMING",
+        "startTime": "09:00:00 AM 13-12-2026"
       },
       {
         "event_category": "Kabaddi",
@@ -366,30 +378,6 @@
         "startTime": "10:00:00 PM 12-12-2026"
       },
       {
-        "event_category": "Cricket",
-        "match_id": 4251188,
-        "title": "Uganda vs Kuwait (ICC Cricket World Cup Qualifiers Playoff, 2026)",
-        "match_name": "Uganda vs Kuwait",
-        "event_name": "ICC Cricket World Cup Qualifiers Playoff, 2026",
-        "src": "https://www.fancode.com/skillup-uploads/cms-media/4251188_53172_UGA_KUW_FC-Web.png",
-        "team_1": "Uganda",
-        "team_2": "Kuwait",
-        "status": "UPCOMING",
-        "startTime": "08:45:00 AM 13-12-2026"
-      },
-      {
-        "event_category": "Cricket",
-        "match_id": 4251189,
-        "title": "United Arab Emirates vs Italy (ICC Cricket World Cup Qualifiers Playoff, 2026)",
-        "match_name": "United Arab Emirates vs Italy",
-        "event_name": "ICC Cricket World Cup Qualifiers Playoff, 2026",
-        "src": "https://www.fancode.com/skillup-uploads/cms-media/4251189_53172_UAE_ITA_FC-Web.png",
-        "team_1": "United Arab Emirates",
-        "team_2": "Italy",
-        "status": "UPCOMING",
-        "startTime": "08:45:00 AM 13-12-2026"
-      },
-      {
         "event_category": "Football",
         "match_id": 4249870,
         "title": "Auckland vs Sydney FC (A-League 2026-27)",
@@ -412,18 +400,6 @@
         "team_2": "Brisbane Roar",
         "status": "UPCOMING",
         "startTime": "11:30:00 AM 12-12-2026"
-      },
-      {
-        "event_category": "Cricket",
-        "match_id": 4251330,
-        "title": "TBC vs TBC (Gelephu Men's T20I Series 2026)",
-        "match_name": "TBC vs TBC",
-        "event_name": "Gelephu Men's T20I Series 2026",
-        "src": "https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_cricket-old.jpg",
-        "team_1": "TBC",
-        "team_2": "TBC",
-        "status": "UPCOMING",
-        "startTime": "09:00:00 AM 13-12-2026"
       },
       {
         "event_category": "Football",
