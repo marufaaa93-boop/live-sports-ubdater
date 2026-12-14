@@ -1,9 +1,9 @@
 {
-  "last_updated": "2026-12-14 20:57:24 UTC",
+  "last_updated": "2026-12-14 21:52:40 UTC",
   "matches": {
     "name": "Fancode Live Matches Data in Json",
     "telegram": "https://t.me/+rQTz5VL8CRpjNTZl",
-    "last update time": "02:16:55 AM 15-12-2026",
+    "last update time": "03:18:20 AM 15-12-2026",
     "matches": [
       {
         "event_category": "Cricket",
@@ -198,18 +198,6 @@
         "startTime": "11:00:00 PM 15-12-2026"
       },
       {
-        "event_category": "Football",
-        "match_id": 4250737,
-        "title": "Manchester City vs Bradford City (Carabao Cup 2026-27)",
-        "match_name": "Manchester City vs Bradford City",
-        "event_name": "Carabao Cup 2026-27",
-        "src": "https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_Football-old-copy.jpg",
-        "team_1": "Manchester City",
-        "team_2": "Bradford City",
-        "status": "UPCOMING",
-        "startTime": "01:30:00 AM 16-12-2026"
-      },
-      {
         "event_category": "Cricket",
         "match_id": 4249536,
         "title": "South Australian Scorpions vs Western Australia Women (Women's National Cricket League, 2026/27)",
@@ -220,6 +208,18 @@
         "team_2": "Western Australia Women",
         "status": "UPCOMING",
         "startTime": "05:30:00 AM 16-12-2026"
+      },
+      {
+        "event_category": "Football",
+        "match_id": 4250737,
+        "title": "Manchester City vs Bradford City (Carabao Cup 2026-27)",
+        "match_name": "Manchester City vs Bradford City",
+        "event_name": "Carabao Cup 2026-27",
+        "src": "https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_Football-old-copy.jpg",
+        "team_1": "Manchester City",
+        "team_2": "Bradford City",
+        "status": "UPCOMING",
+        "startTime": "01:30:00 AM 16-12-2026"
       },
       {
         "event_category": "Football",
@@ -319,18 +319,6 @@
       },
       {
         "event_category": "Cricket",
-        "match_id": 4251103,
-        "title": "Yalla Shabab Giants vs Royal Oman Stallions (Oman D20 2026)",
-        "match_name": "Yalla Shabab Giants vs Royal Oman Stallions",
-        "event_name": "Oman D20 2026",
-        "src": "https://www.fancode.com/skillup-uploads/cms-media/4251103_53163_YSG_ROS_fc-web.jpg",
-        "team_1": "Yalla Shabab Giants",
-        "team_2": "Royal Oman Stallions",
-        "status": "UPCOMING",
-        "startTime": "11:30:00 AM 16-12-2026"
-      },
-      {
-        "event_category": "Cricket",
         "match_id": 4251269,
         "title": "Sydney Thunder vs Adelaide Strikers (Big Bash League, 2026/27)",
         "match_name": "Sydney Thunder vs Adelaide Strikers",
@@ -340,6 +328,18 @@
         "team_2": "Adelaide Strikers",
         "status": "UPCOMING",
         "startTime": "01:45:00 PM 16-12-2026"
+      },
+      {
+        "event_category": "Cricket",
+        "match_id": 4251103,
+        "title": "Yalla Shabab Giants vs Royal Oman Stallions (Oman D20 2026)",
+        "match_name": "Yalla Shabab Giants vs Royal Oman Stallions",
+        "event_name": "Oman D20 2026",
+        "src": "https://www.fancode.com/skillup-uploads/cms-media/4251103_53163_YSG_ROS_fc-web.jpg",
+        "team_1": "Yalla Shabab Giants",
+        "team_2": "Royal Oman Stallions",
+        "status": "UPCOMING",
+        "startTime": "11:30:00 AM 16-12-2026"
       },
       {
         "event_category": "Golf",
@@ -390,18 +390,6 @@
         "startTime": "02:00:00 PM 16-12-2026"
       },
       {
-        "event_category": "Live Events",
-        "match_id": 4251316,
-        "title": "Auction vs Andhra Pradesh (Kakinada Premier League Auction)",
-        "match_name": "Auction",
-        "event_name": "Kakinada Premier League Auction",
-        "src": "https://www.fancode.com/skillup-uploads/cms-media/Kakinada-Premier-League-Auction-2026-Web.png",
-        "team_1": "Auction",
-        "team_2": "Andhra Pradesh",
-        "status": "UPCOMING",
-        "startTime": "11:00:00 AM 16-12-2026"
-      },
-      {
         "event_category": "Cricket",
         "match_id": 4251104,
         "title": "Majees Titans vs Mustafa Fragrance House Strikers (Oman D20 2026)",
@@ -412,6 +400,18 @@
         "team_2": "Mustafa Fragrance House Strikers",
         "status": "UPCOMING",
         "startTime": "04:00:00 PM 16-12-2026"
+      },
+      {
+        "event_category": "Live Events",
+        "match_id": 4251316,
+        "title": "Auction vs Andhra Pradesh (Kakinada Premier League Auction)",
+        "match_name": "Auction",
+        "event_name": "Kakinada Premier League Auction",
+        "src": "https://www.fancode.com/skillup-uploads/cms-media/Kakinada-Premier-League-Auction-2026-Web.png",
+        "team_1": "Auction",
+        "team_2": "Andhra Pradesh",
+        "status": "UPCOMING",
+        "startTime": "11:00:00 AM 16-12-2026"
       },
       {
         "event_category": "Cricket",
