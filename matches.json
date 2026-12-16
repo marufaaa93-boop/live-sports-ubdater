@@ -1,9 +1,9 @@
 {
-  "last_updated": "2026-12-16 02:23:27 UTC",
+  "last_updated": "2026-12-16 03:01:48 UTC",
   "matches": {
     "name": "Fancode Live Matches Data in Json",
     "telegram": "https://t.me/+rQTz5VL8CRpjNTZl",
-    "last update time": "07:29:34 AM 16-12-2026",
+    "last update time": "08:20:35 AM 16-12-2026",
     "matches": [
       {
         "event_category": "Cricket",
@@ -103,6 +103,18 @@
       },
       {
         "event_category": "Cricket",
+        "match_id": 4250960,
+        "title": "Australia vs New Zealand (New Zealand tour of Australia, 2026-27)",
+        "match_name": "Australia vs New Zealand",
+        "event_name": "New Zealand tour of Australia, 2026-27",
+        "src": "https://www.fancode.com/skillup-uploads/cms-media/Australia-vs-New-Zealand-Test-Series-webl_1797332506046.png",
+        "team_1": "Australia",
+        "team_2": "New Zealand",
+        "status": "UPCOMING",
+        "startTime": "06:00:00 AM 17-12-2026"
+      },
+      {
+        "event_category": "Cricket",
         "match_id": 4251585,
         "title": "UP Challengers vs Bihar Yoddhas (Super T10 League 2026)",
         "match_name": "UP Challengers vs Bihar Yoddhas",
@@ -160,18 +172,6 @@
         "team_2": "IAS Invincibles",
         "status": "UPCOMING",
         "startTime": "08:30:00 PM 16-12-2026"
-      },
-      {
-        "event_category": "Cricket",
-        "match_id": 4250960,
-        "title": "Australia vs New Zealand (New Zealand tour of Australia, 2026-27)",
-        "match_name": "Australia vs New Zealand",
-        "event_name": "New Zealand tour of Australia, 2026-27",
-        "src": "https://www.fancode.com/skillup-uploads/cms-media/Australia-vs-New-Zealand-Test-Series-webl_1797332506046.png",
-        "team_1": "Australia",
-        "team_2": "New Zealand",
-        "status": "UPCOMING",
-        "startTime": "06:00:00 AM 17-12-2026"
       },
       {
         "event_category": "Football",
